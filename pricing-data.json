@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-20T14:05:55.989Z",
+  "generated_at_utc": "2026-12-01T15:32:04.015Z",
   "source": "src/config/subscriptionPlans.js",
   "plan_order": [
     "starter_lite",
@@ -317,9 +317,9 @@
         },
         "ai_auto_capture": {
           "name": "AI Automation Suite",
-          "price": 519,
+          "price": 590,
           "price_usd": 49,
-          "annual_price": 5605,
+          "annual_price": 6372,
           "annual_price_usd": 529,
           "annual_discount_percent": 10,
           "limit": 1,
@@ -702,9 +702,9 @@
         },
         "ai_auto_capture": {
           "name": "AI Automation Suite",
-          "price": 519,
+          "price": 590,
           "price_usd": 49,
-          "annual_price": 5605,
+          "annual_price": 6372,
           "annual_price_usd": 529,
           "annual_discount_percent": 10,
           "limit": 1,
@@ -1125,9 +1125,9 @@
         },
         "ai_auto_capture": {
           "name": "AI Automation Suite",
-          "price": 519,
+          "price": 590,
           "price_usd": 49,
-          "annual_price": 5605,
+          "annual_price": 6372,
           "annual_price_usd": 529,
           "annual_discount_percent": 10,
           "limit": 1,
@@ -1555,9 +1555,9 @@
         },
         "ai_auto_capture": {
           "name": "AI Automation Suite",
-          "price": 519,
+          "price": 590,
           "price_usd": 49,
-          "annual_price": 5605,
+          "annual_price": 6372,
           "annual_price_usd": 529,
           "annual_discount_percent": 10,
           "limit": 1,
@@ -1953,9 +1953,9 @@
         },
         "ai_auto_capture": {
           "name": "AI Automation Suite",
-          "price": 519,
+          "price": 590,
           "price_usd": 49,
-          "annual_price": 5605,
+          "annual_price": 6372,
           "annual_price_usd": 529,
           "annual_discount_percent": 10,
           "limit": 1,
@@ -2320,9 +2320,9 @@
         },
         "ai_auto_capture": {
           "name": "AI Automation Suite",
-          "price": 519,
+          "price": 590,
           "price_usd": 49,
-          "annual_price": 5605,
+          "annual_price": 6372,
           "annual_price_usd": 529,
           "annual_discount_percent": 10,
           "limit": 1,

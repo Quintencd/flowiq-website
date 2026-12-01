@@ -2,6 +2,8 @@
 
 **This folder is the live marketing site for www.flowiq.info.**
 
+- **AI Automation price:** [1 December R590/month alignment](docs/Website/2026-12-01_ai_automation_price_alignment.md). Locally verified; Quinten publication and coordinated backend cutover pending.
+
 ## Workspace and Deploy Workflow
 
 - Local folder: `/Users/quintenmac/dev/FreightIQ/flowiq_website`
