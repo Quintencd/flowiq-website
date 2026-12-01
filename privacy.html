@@ -66,7 +66,7 @@
   <main class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-24 pt-32">
     <article class="bg-white border border-slate-200 rounded-xl p-8 shadow-sm">
       <h1 class="text-3xl font-bold text-slate-900 mb-2">Privacy Policy (POPIA)</h1>
-      <p class="text-slate-500 text-sm mb-8">Last Updated: 11 October 2026 · Applicable Law: Protection of Personal Information Act, 4 of 2013 (POPIA)</p>
+      <p class="text-slate-500 text-sm mb-8">Last Updated: 1 December 2026 · Applicable Law: Protection of Personal Information Act, 4 of 2013 (POPIA)</p>
 
       <section class="mb-8">
         <h2 class="text-xl font-semibold text-slate-900 mb-3">1. Purpose</h2>
@@ -174,7 +174,7 @@
 
       <section id="google-email-data" class="mb-8 scroll-mt-24">
         <h2 class="text-xl font-semibold text-slate-900 mb-3">10. Google Email and Google Workspace API Data</h2>
-        <p class="text-slate-600 mb-4">When an organisation administrator connects a Google or Gmail account, FlowIQ uses the minimum Google permissions needed for the features the administrator chooses.</p>
+        <p class="text-slate-600 mb-4">Google email is connected by an organisation administrator. Personal Google Calendar is connected separately by each permitted user. FlowIQ requests only the Google permissions needed for the selected features.</p>
 
         <h3 class="text-base font-semibold text-slate-900 mb-2">Data accessed and how it is used</h3>
         <ul class="list-disc list-inside text-slate-600 space-y-1 mb-4">
@@ -182,12 +182,20 @@
           <li>The normal send-only connection cannot read, search, modify, delete, or manage messages in the connected inbox.</li>
           <li>Incoming Documents is optional and requires a separate, explicit read-only permission. If enabled, FlowIQ uses that permission only to search for messages matching the organisation's configured recipient address or Gmail label and to retrieve the message and attachment identifiers, sender, recipient, subject, received time, supported PDF or image attachments, file hashes, processing status, validation warnings, and extracted draft fields needed for the visible InvoiceIQ or PurchaseIQ capture workflow.</li>
           <li>Incoming Documents does not modify or delete email, mark messages as read, send replies, or retain unrelated message body content.</li>
-          <li>Google user data is used only to provide the email sending, incoming-document capture, security, support, and user-facing workflow functions requested by the organisation.</li>
+          <li>Google user data is used only to provide the email sending, incoming-document capture, calendar reminders, security, support, and user-facing workflow functions requested by the organisation or connected user.</li>
+        </ul>
+
+        <h3 id="google-calendar-data" class="text-base font-semibold text-slate-900 mb-2 scroll-mt-24">Personal Google Calendar</h3>
+        <ul class="list-disc list-inside text-slate-600 space-y-1 mb-4">
+          <li>Connecting a personal calendar is optional and requires that user's Calendar permission in the current FlowIQ organisation. The connection is separate from company email and other users' calendars.</li>
+          <li>FlowIQ accesses the connected account's verified identity and email address. The <code>calendar.calendarlist.readonly</code> permission lets FlowIQ list calendar names, identifiers, and write access so the user can select a writable destination. It does not let FlowIQ change calendar sharing.</li>
+          <li>The <code>calendar.events</code> permission lets FlowIQ create, read, update, and remove its own task and reminder events in the selected calendar. These events contain the reminder title, dates and times, and a link to the underlying FlowIQ record. FlowIQ does not invite guests or manage unrelated calendar events. If calendar-to-FlowIQ updates are enabled, time changes to those FlowIQ events can update the corresponding reminder within the user's existing record permissions.</li>
         </ul>
 
         <h3 class="text-base font-semibold text-slate-900 mb-2">Storage, protection, and deletion</h3>
         <ul class="list-disc list-inside text-slate-600 space-y-1 mb-4">
           <li>Google OAuth access and refresh tokens are encrypted and stored server-side. They are not returned to the browser.</li>
+          <li>Calendar account identity, the selected destination, event identifiers, reminder details, and synchronization status are stored in private records scoped to the connected user and organisation. Disconnecting Calendar pauses synchronization and queues removal of FlowIQ-managed events. Stored Calendar OAuth credentials are deleted after event cleanup finishes. Disconnecting does not delete the underlying FlowIQ tasks or business records. Users can also revoke FlowIQ's access in their Google Account settings.</li>
           <li>Captured message metadata, supported attachments, processing records, and extracted draft fields are stored in private, organisation-scoped records. They remain part of the resulting review queue or business record until an authorised user deletes the supported record or requests deletion, subject to the organisation's business-record requirements and applicable law.</li>
           <li>Disconnecting Google email stops new access, pauses incoming monitoring, deletes FlowIQ's encrypted OAuth credential, and attempts to revoke the Google token. Disconnecting does not automatically delete attachments, drafts, or business records already imported at the organisation's request; those records remain subject to the organisation's normal retention and deletion controls.</li>
           <li>An authorised user may request deletion of applicable Google-derived data by contacting <a href="mailto:support@flowiq.info" class="text-orange-600 hover:underline font-medium">support@flowiq.info</a>, subject to legal retention requirements.</li>

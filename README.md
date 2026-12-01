@@ -24,6 +24,8 @@ Current working agreement: Quinten performs GitHub pushes and website publicatio
 
 - **BrandIQ Google OAuth:** [11 October optional conversion disclosure handoff](docs/Website/2026-10-11_brandiq_google_conversion_disclosure.md). Local-only Google Data Manager payload/consent explanation; owner review and website publication remain separate gates.
 
+- **Personal Google Calendar:** [1 December data disclosure](docs/Website/2026-12-01_google_calendar_disclosure.md). Describes the separate per-user OAuth connection, calendar list and FlowIQ reminder access, private storage and disconnect cleanup. Public readback and Google verification follow Quinten's website publication.
+
 - **Microsoft publisher-domain setup:** [8 October verification-file handoff](docs/Website/2026-10-08_microsoft_publisher_domain_handoff.md). 24 October successor adds the approved FlowIQ work email app ID while preserving both prior IDs; exact-path routing is unchanged. Public publication and Microsoft verification remain pending.
 
 - **Edit here** for homepage, pricing, solutions, use-cases, tools, compare, glossary, signup, login, book-demo, modules, and all SEO pages.
