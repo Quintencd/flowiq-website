@@ -2,7 +2,7 @@
 
 **This folder is the live marketing site for www.flowiq.info.**
 
-- **AI Automation price:** [1 December R590/month alignment](docs/Website/2026-12-01_ai_automation_price_alignment.md). Locally verified; Quinten publication and coordinated backend cutover pending.
+- **AI Automation price — live:** [R590/month rollout closure](docs/Website/2026-12-01_ai_automation_price_alignment.md). Published website/app feeds and deployed billing use R590/month (R6,372 annual) for new paid AI add-ons; final evidence and exact limits are recorded.
 
 ## Workspace and Deploy Workflow
 
