@@ -1,17 +1,83 @@
-import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync}from'node:fs';import vm from'node:vm';
-const html=readFileSync(new URL('../signup/index.html',import.meta.url),'utf8');
-const codes=['ZAR','USD','EUR','GBP','CNY','AUD','CAD','JPY','NZD','SGD'];
-function element(){const listeners={},attributes={},classes=new Set(['hidden','is-placeholder']);let children=[],content='';return{value:'',textContent:'',listeners,attributes,classList:{add:(c)=>classes.add(c),remove:(c)=>classes.delete(c),contains:(c)=>classes.has(c)},get children(){return children;},set innerHTML(v){content=v;if(v==='')children=[];},get innerHTML(){return content;},setAttribute:(k,v)=>attributes[k]=v,addEventListener:(k,fn)=>(listeners[k]??=[]).push(fn),appendChild:(node)=>children.push(node),dispatchEvent(e){for(const f of listeners[e.type]||[])f(e);return true;},click(){this.dispatchEvent({type:'click'});}};}
-function mount(){const input=element(),button=element(),label=element(),menu=element(),events=[];const nodes={baseCurrency:input,baseCurrencyButton:button,baseCurrencyButtonLabel:label,baseCurrencyMenu:menu};const wrapper={contains:()=>true,querySelector:s=>s==='.flowiq-select-btn'?button:menu};input.addEventListener('input',()=>events.push('input'));input.addEventListener('change',()=>events.push('change'));
-const context={window:{},Event:class{constructor(type){this.type=type;}},document:{getElementById:id=>nodes[id],querySelector:()=>wrapper,querySelectorAll:()=>[wrapper],createElement:()=>element(),addEventListener:()=>{}}};vm.createContext(context);
-const start=html.indexOf('            const flowiqSelectWrappers =');const end=html.indexOf("            setupFlowIQSelect({\n                fieldId: 'industry'",start);assert.ok(start>=0&&end>start);
-const configStart=html.indexOf("            setupFlowIQSelect({\n                fieldId: 'baseCurrency'");const configEnd=html.indexOf('            });',configStart)+'            });'.length;assert.ok(configStart>0&&configEnd>configStart);
-vm.runInContext(html.slice(start,end)+'\n'+html.slice(configStart,configEnd),context);return{input,button,label,menu,events};}
-function validate(value){const start=html.indexOf("                if (!['ZAR','USD'");assert.ok(start>0);const end=html.indexOf('\n\n',start);return vm.runInNewContext('const validationErrors=[];'+html.slice(start,end)+';validationErrors',{formData:new Map([['baseCurrency',value]])});}
-test('actual custom selector begins empty and presents exactly ten supported codes',()=>{const f=mount();assert.equal(f.input.value,'');assert.equal(f.menu.children.length,10);assert.deepEqual(f.menu.children.map(x=>x.innerHTML.match(/<span>([^<]+)<\/span>$/)[1]),codes);assert.equal(validate('').length,1);assert.equal(validate('ZZZ').length,1);});
-test('selecting every supported code updates the submitted value, label and events',()=>{for(const [index,code]of codes.entries()){const f=mount();f.button.click();assert.equal(f.menu.classList.contains('hidden'),false);f.menu.children[index].click();assert.equal(f.input.value,code);assert.equal(f.label.textContent,code);assert.equal(f.menu.classList.contains('hidden'),true);assert.deepEqual(f.events,['input','change']);assert.equal(validate(code).length,0);const expression=html.match(/base_currency:\s*([^,\n]+)/)?.[1];assert.ok(expression);assert.equal(vm.runInNewContext(expression,{formData:new Map([['baseCurrency',f.input.value]])}),code);}});
-test('escape closes the selector without changing the saved form choice',()=>{const f=mount();f.button.click();f.menu.children[2].click();f.button.click();f.button.dispatchEvent({type:'keydown',key:'Escape'});assert.equal(f.input.value,'EUR');assert.equal(f.menu.classList.contains('hidden'),true);});
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import vm from 'node:vm';
 
-// Evaluate the actual preflight block with inert HTTP responses. No requests leave this test.
-test('a form cannot submit its choice to an older backend that would ignore currency',async()=>{const start=html.indexOf('                const currencyProtocol = await fetch('),end=html.indexOf('                const response = await fetch(',start);assert.ok(start>0&&end>start);const source='(async()=>{'+html.slice(start,end)+"return 'ready';})()";for(const response of [{ok:false,headers:{get:()=>null}},{ok:true,headers:{get:()=>null}},{ok:true,headers:{get:()=> 'older'}}]){let calls=0;await assert.rejects(vm.runInNewContext(source,{fetch:async(_url,options)=>{calls++;assert.equal(options.method,'OPTIONS');return response;}}),/reload/);assert.equal(calls,1);}assert.equal(await vm.runInNewContext(source,{fetch:async()=>({ok:true,headers:{get:()=> 'creation-v1'}})}),'ready');});
-test('success cannot redirect past an unverified/mismatched saved currency',()=>{const start=html.indexOf('                if (response.ok && data.base_currency');assert.ok(start>0);const end=html.indexOf('\n\n',start),source=html.slice(start,end);for(const value of [undefined,'USD'])assert.throws(()=>vm.runInNewContext(source,{response:{ok:true},data:{base_currency:value},formData:new Map([['baseCurrency','EUR']])}),/could not confirm/);assert.doesNotThrow(()=>vm.runInNewContext(source,{response:{ok:true},data:{base_currency:'EUR'},formData:new Map([['baseCurrency','EUR']])}));});
+const html = readFileSync(new URL('../signup/index.html', import.meta.url), 'utf8');
+
+// Creation-time currency remains a held backend feature. Do not offer a choice
+// the deployed handler cannot save. Historical feature tests remain in Git.
+test('signup does not offer or require the unreleased currency contract', () => {
+  assert.doesNotMatch(html, /baseCurrency|base_currency|X-FlowIQ-Currency-Setup|creation-v1/);
+  assert.doesNotMatch(html, /Company setup is being updated/);
+});
+
+test('actual request sends one direct POST preserving security and legal consent for both account types', async () => {
+  const start = html.indexOf("                signupFailureStage = 'signup_request';");
+  const end = html.indexOf('\n                let data;', start);
+  assert.ok(start > 0 && end > start);
+  for (const isAccountantFirm of [false, true]) {
+    const calls = [];
+    const context = {
+      signupFailureStage: 'client_validation',
+      accountTypeValue: isAccountantFirm ? 'accountant_firm' : 'organization',
+      isAccountantFirm, emailValue: 'synthetic@example.invalid',
+      formData: new Map([['companyName', 'Synthetic'], ['password', 'synthetic-only']]),
+      orgId: 'synthetic-org', supabaseKey: 'synthetic-public-key',
+      companyWebsiteUrl: '', signupReferralSource: 'search', signupReferralDetail: '',
+      partnerReferralCode: '', partnerWarmReferralToken: '',
+      FLOWIQ_LEGAL_VERSION: 'synthetic-version', legalAcceptedAt: 'synthetic-time',
+      FLOWIQ_TERMS_URL: '/terms', FLOWIQ_PRIVACY_URL: '/privacy',
+      legalAcceptanceSourceUrl: '/signup', legalAcceptanceLocale: 'en', legalAcceptanceUserAgent: 'synthetic',
+      dataRiskAcknowledgementAccepted: true,
+      accountantOperatorTermsAccepted: isAccountantFirm,
+      accountantBreachProcessAccepted: isAccountantFirm,
+      accountantCrossBorderControlsAccepted: isAccountantFirm,
+      accountantPractitionerDeclarationAccepted: isAccountantFirm,
+      shopifyInstallClaim: null, turnstileToken: 'synthetic-challenge',
+      document: { getElementById: () => ({ checked: true }) },
+      fetch: async (url, options) => { calls.push({ url, options }); return { ok: true }; },
+    };
+    await vm.runInNewContext('(async () => {' + html.slice(start, end) + '})()', context);
+    assert.equal(context.signupFailureStage, 'signup_request');
+    assert.equal(calls.length, 1);
+    assert.equal(calls[0].url, 'https://yvbhjlmvpipniedwvdji.supabase.co/functions/v1/public-signup');
+    assert.equal(calls[0].options.method, 'POST');
+    const body = JSON.parse(calls[0].options.body);
+    assert.equal(body.account_type, context.accountTypeValue);
+    assert.equal(body.company_name, 'Synthetic');
+    assert.equal(body.turnstile_token, 'synthetic-challenge');
+    assert.equal(body.terms_accepted, true);
+    assert.equal(body.privacy_accepted, true);
+    assert.equal(body.data_responsibility_acknowledged, true);
+    assert.equal(body.accountant_operator_terms_accepted, isAccountantFirm ? true : null);
+    assert.equal(Object.hasOwn(body, 'base_currency'), false);
+  }
+});
+
+function handleResponse(response) {
+  const start = html.indexOf('                let data;');
+  const end = html.indexOf('                // Notify support of new signup', start);
+  assert.ok(start > 0 && end > start);
+  return vm.runInNewContext('(async () => {' + html.slice(start, end) + 'return data;})()', {
+    response, console: { log() {}, error() {} },
+    highlightFieldError() {}, resetTurnstile() {},
+  });
+}
+
+test('legacy successful response without currency reaches success', async () => {
+  const data = await handleResponse(new Response(JSON.stringify({ success: true }), { status: 200 }));
+  assert.equal(data.success, true);
+});
+
+test('server rejection and malformed responses still stop success', async () => {
+  await assert.rejects(handleResponse(new Response(JSON.stringify({ error: 'Synthetic rejection' }), { status: 400 })), /Synthetic rejection/);
+  await assert.rejects(handleResponse(new Response('Synthetic unavailable', { status: 503 })), /Server error: Synthetic unavailable/);
+});
+
+test('inline classic scripts parse', () => {
+  for (const match of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)) {
+    if (/\bsrc=|application\/ld\+json|type=["']module/.test(match[1])) continue;
+    new vm.Script(match[2]);
+  }
+});
