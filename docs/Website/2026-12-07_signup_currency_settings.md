@@ -1,0 +1,9 @@
+# Signup currency into organisation Settings — 7 December 2026
+
+Authority: Quinten requested that the currency chosen on the signup page becomes the organisation currency in Settings. Same issue MAIN as app docs/Settings/2026-12-07_signup_currency_persistence.md. Website main e329189; own separate Quintencd/flowiq-website property, no publication authority. Existing compatible page is preserved in Git parent and the earlier same-day compatibility record remains historical.
+
+Restore the previously implemented branded explicit ten-currency selector, with current editable-setting copy. Submit base_currency only after OPTIONS confirms X-FlowIQ-Currency-Setup:signup-v2; accept success only when the returned base matches. An account-created/currency-confirmation failure explicitly directs sign-in/support and no repeat signup. Preserve legal, Turnstile, accountant, trial, referral and normal error paths.
+
+The exact backend candidate is a small v329-based overlay, preserving released insert-only/new-org-only ordering and all deployed dependencies. No held October immutability migration or current local foreign signup handler is selected. Legacy published forms remain accepted by the backend without an explicit choice. Backend deployment/Required CI remains a prerequisite: do not publish this new form against v329 or the earlier creation-v1 handler. Quinten owns GitHub publication and customer signup testing. Recovery: restore only this website change to its compatible parent; backend recovery preserves already created organisations/currencies.
+
+Acceptance: source request/response/protocol/security tests, inline-script parsing and review the branded selector. No real signup, notification, new account or customer financial mutation. App record owns backend pins/checks/readback and remaining gates.

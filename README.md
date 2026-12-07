@@ -2,6 +2,8 @@
 
 **This folder is the live marketing site for www.flowiq.info.**
 
+- **Signup currency follow-up — 7 December:** [Matched currency signup preparation](docs/Website/2026-12-07_signup_currency_settings.md) restores the choice only with the new backend protocol; publication is held until backend qualification/deployment.
+
 - **Signup compatibility — 7 December:** [Restore the deployed signup contract](docs/Website/2026-12-07_signup_backend_compatibility.md). Removes the prematurely published currency requirement that blocks account creation. Local source fix; Quinten owns publication and customer testing.
 
 - **AI Automation price — live:** [R590/month rollout closure](docs/Website/2026-12-01_ai_automation_price_alignment.md). Published website/app feeds and deployed billing use R590/month (R6,372 annual) for new paid AI add-ons; final evidence and exact limits are recorded.
