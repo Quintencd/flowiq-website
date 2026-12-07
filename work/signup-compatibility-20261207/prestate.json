@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-07T08:33:10.661864+00:00",
+  "website_head": "e31286798bd712f99acb7acf9673c240f721f822",
+  "local_signup_sha256": "da109e1f7682d97b7992c9373e5794bb45b0c087f5003e1ad67a1a6f6067342c",
+  "live_signup_sha256": "b3cd04c155ad0ab0ed93b83e3c3fc20e5531a9da98d4103197a1f711c237bd69",
+  "live_matches_local": false,
+  "live_requires_creation_v1": true,
+  "backend_version": 329,
+  "backend_supports_creation_v1": false,
+  "backend_verify_jwt": false
+}

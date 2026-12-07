@@ -1,0 +1,65 @@
+[   45414ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2:1
+[   45513ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:64
+[   45513ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://challenges.cloudflare.com/turnstile/v0/api.js:1
+[   45514ms] [LOG] Signup page loaded - version 4.0 (all-or-nothing password conformance) @ http://127.0.0.1:3334/signup/:42
+[   45652ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://web-sdk.smartlook.com/recorder.js:1
+[   45655ms] [LOG] Signup form initialized - login required after account creation @ http://127.0.0.1:3334/signup/:1332
+[   45678ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://www.googletagmanager.com/gtm.js?id=GTM-5L45DPGL:1
+[   45678ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://www.googletagmanager.com/gtag/js?id=G-1QJKZJ7V0T:1
+[   45688ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ipapi.co/json/:1
+[   45689ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://www.clarity.ms/tag/vqjuz4ha1k:1
+[   45691ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://yvbhjlmvpipniedwvdji.supabase.co/functions/v1/public-website-analytics:1
+[  101904ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ipapi.co/json/:1
+[  101906ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://yvbhjlmvpipniedwvdji.supabase.co/functions/v1/public-website-analytics:1
+[  102186ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ipapi.co/json/:1
+[  102187ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://yvbhjlmvpipniedwvdji.supabase.co/functions/v1/public-website-analytics:1
+[  110587ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2:1
+[  110736ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://challenges.cloudflare.com/turnstile/v0/api.js:1
+[  110819ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:64
+[  110820ms] [LOG] Signup page loaded - version 4.0 (all-or-nothing password conformance) @ http://127.0.0.1:3334/signup/:42
+[  110864ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://web-sdk.smartlook.com/recorder.js:1
+[  110866ms] [LOG] Signup form initialized - login required after account creation @ http://127.0.0.1:3334/signup/:1332
+[  110883ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://www.googletagmanager.com/gtm.js?id=GTM-5L45DPGL:1
+[  110883ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://www.googletagmanager.com/gtag/js?id=G-1QJKZJ7V0T:1
+[  110889ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ipapi.co/json/:1
+[  110889ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://www.clarity.ms/tag/vqjuz4ha1k:1
+[  110897ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://yvbhjlmvpipniedwvdji.supabase.co/functions/v1/public-website-analytics:1
+[  110904ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ipapi.co/json/:1
+[  110908ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://yvbhjlmvpipniedwvdji.supabase.co/functions/v1/public-website-analytics:1
+[  110917ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ipapi.co/json/:1
+[  110918ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://yvbhjlmvpipniedwvdji.supabase.co/functions/v1/public-website-analytics:1
+[  111247ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ipapi.co/json/:1
+[  111248ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://yvbhjlmvpipniedwvdji.supabase.co/functions/v1/public-website-analytics:1
+[  111338ms] [ERROR] Signup error: Error: Please fill in all required fields: security verification
+    at HTMLFormElement.<anonymous> (http://127.0.0.1:3334/signup/:1517:45) @ http://127.0.0.1:3334/signup/:1762
+[  111349ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ipapi.co/json/:1
+[  111352ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://yvbhjlmvpipniedwvdji.supabase.co/functions/v1/public-website-analytics:1
+[  112284ms] [LOG] Raw response text: {"success":true,"org_id":"synthetic-org","user_id":"synthetic-user"} @ http://127.0.0.1:3334/signup/:1583
+[  112284ms] [LOG] Response headers: {content-length: 68, content-type: application/json} @ http://127.0.0.1:3334/signup/:1584
+[  112305ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ipapi.co/json/:1
+[  112308ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://yvbhjlmvpipniedwvdji.supabase.co/functions/v1/public-website-analytics:1
+[  112532ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2:1
+[  112569ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:64
+[  112569ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://challenges.cloudflare.com/turnstile/v0/api.js:1
+[  112569ms] [LOG] Signup page loaded - version 4.0 (all-or-nothing password conformance) @ http://127.0.0.1:3334/signup/:42
+[  112798ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://web-sdk.smartlook.com/recorder.js:1
+[  112801ms] [LOG] Signup form initialized - login required after account creation @ http://127.0.0.1:3334/signup/:1332
+[  112815ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://www.googletagmanager.com/gtm.js?id=GTM-5L45DPGL:1
+[  112815ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://www.googletagmanager.com/gtag/js?id=G-1QJKZJ7V0T:1
+[  112816ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ipapi.co/json/:1
+[  112817ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://www.clarity.ms/tag/vqjuz4ha1k:1
+[  112822ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://yvbhjlmvpipniedwvdji.supabase.co/functions/v1/public-website-analytics:1
+[  112833ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ipapi.co/json/:1
+[  112836ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://yvbhjlmvpipniedwvdji.supabase.co/functions/v1/public-website-analytics:1
+[  112848ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ipapi.co/json/:1
+[  112849ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://yvbhjlmvpipniedwvdji.supabase.co/functions/v1/public-website-analytics:1
+[  113163ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ipapi.co/json/:1
+[  113164ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://yvbhjlmvpipniedwvdji.supabase.co/functions/v1/public-website-analytics:1
+[  113263ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ https://yvbhjlmvpipniedwvdji.supabase.co/functions/v1/public-signup:1
+[  113263ms] [LOG] Raw response text: {"error":"Synthetic signup rejection"} @ http://127.0.0.1:3334/signup/:1583
+[  113263ms] [LOG] Response headers: {content-length: 38, content-type: application/json} @ http://127.0.0.1:3334/signup/:1584
+[  113263ms] [ERROR] Signup error response: {status: 400, statusText: Bad Request, data: Object, rawText: {"error":"Synthetic signup rejection"}, errorCode: undefined} @ http://127.0.0.1:3334/signup/:1598
+[  113263ms] [ERROR] Signup error: Error: Synthetic signup rejection
+    at HTMLFormElement.<anonymous> (http://127.0.0.1:3334/signup/:1666:27) @ http://127.0.0.1:3334/signup/:1762
+[  113270ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ipapi.co/json/:1
+[  113271ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://yvbhjlmvpipniedwvdji.supabase.co/functions/v1/public-website-analytics:1
