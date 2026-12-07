@@ -5,16 +5,14 @@ import vm from 'node:vm';
 
 const html = readFileSync(new URL('../signup/index.html', import.meta.url), 'utf8');
 
-// The new form is published only after the matched backend; it must never
-// silently send a choice to a handler that ignores it.
-test('signup requires explicit base currency and the matched backend protocol', () => {
-  assert.match(html, /name="baseCurrency"/);
-  assert.match(html, /base_currency: formData.get\('baseCurrency'\)/);
-  assert.match(html, /signup-v2/);
-  assert.doesNotMatch(html, /base currency is fixed after/);
+// Creation-time currency remains a held backend feature. Do not offer a choice
+// the deployed handler cannot save. Historical feature tests remain in Git.
+test('signup does not offer or require the unreleased currency contract', () => {
+  assert.doesNotMatch(html, /baseCurrency|base_currency|X-FlowIQ-Currency-Setup|creation-v1/);
+  assert.doesNotMatch(html, /Company setup is being updated/);
 });
 
-test('actual request sends protocol check and one POST preserving security and legal consent for both account types', async () => {
+test('actual request sends one direct POST preserving security and legal consent for both account types', async () => {
   const start = html.indexOf("                signupFailureStage = 'signup_request';");
   const end = html.indexOf('\n                let data;', start);
   assert.ok(start > 0 && end > start);
@@ -24,7 +22,7 @@ test('actual request sends protocol check and one POST preserving security and l
       signupFailureStage: 'client_validation',
       accountTypeValue: isAccountantFirm ? 'accountant_firm' : 'organization',
       isAccountantFirm, emailValue: 'synthetic@example.invalid',
-      formData: new Map([['companyName', 'Synthetic'], ['password', 'synthetic-only'], ['baseCurrency','EUR']]),
+      formData: new Map([['companyName', 'Synthetic'], ['password', 'synthetic-only']]),
       orgId: 'synthetic-org', supabaseKey: 'synthetic-public-key',
       companyWebsiteUrl: '', signupReferralSource: 'search', signupReferralDetail: '',
       partnerReferralCode: '', partnerWarmReferralToken: '',
@@ -38,15 +36,14 @@ test('actual request sends protocol check and one POST preserving security and l
       accountantPractitionerDeclarationAccepted: isAccountantFirm,
       shopifyInstallClaim: null, turnstileToken: 'synthetic-challenge',
       document: { getElementById: () => ({ checked: true }) },
-      fetch: async (url, options) => { calls.push({ url, options }); return { ok: true, headers: new Headers({'X-FlowIQ-Currency-Setup':'signup-v2'}) }; },
+      fetch: async (url, options) => { calls.push({ url, options }); return { ok: true }; },
     };
     await vm.runInNewContext('(async () => {' + html.slice(start, end) + '})()', context);
     assert.equal(context.signupFailureStage, 'signup_request');
-    assert.equal(calls.length, 2);
-    assert.equal(calls[0].options.method, 'OPTIONS');
+    assert.equal(calls.length, 1);
     assert.equal(calls[0].url, 'https://yvbhjlmvpipniedwvdji.supabase.co/functions/v1/public-signup');
-    assert.equal(calls[1].options.method, 'POST');
-    const body = JSON.parse(calls[1].options.body);
+    assert.equal(calls[0].options.method, 'POST');
+    const body = JSON.parse(calls[0].options.body);
     assert.equal(body.account_type, context.accountTypeValue);
     assert.equal(body.company_name, 'Synthetic');
     assert.equal(body.turnstile_token, 'synthetic-challenge');
@@ -54,7 +51,7 @@ test('actual request sends protocol check and one POST preserving security and l
     assert.equal(body.privacy_accepted, true);
     assert.equal(body.data_responsibility_acknowledged, true);
     assert.equal(body.accountant_operator_terms_accepted, isAccountantFirm ? true : null);
-    assert.equal(body.base_currency, 'EUR');
+    assert.equal(Object.hasOwn(body, 'base_currency'), false);
   }
 });
 
@@ -63,15 +60,14 @@ function handleResponse(response) {
   const end = html.indexOf('                // Notify support of new signup', start);
   assert.ok(start > 0 && end > start);
   return vm.runInNewContext('(async () => {' + html.slice(start, end) + 'return data;})()', {
-    response, formData: new Map([['baseCurrency','EUR']]), console: { log() {}, error() {} },
+    response, console: { log() {}, error() {} },
     highlightFieldError() {}, resetTurnstile() {},
   });
 }
 
-test('chosen currency must be acknowledged before the new form signals success', async () => {
-  const data=await handleResponse(new Response(JSON.stringify({success:true,base_currency:'EUR'}),{status:200}));
-  assert.equal(data.base_currency,'EUR');
-  await assert.rejects(handleResponse(new Response(JSON.stringify({success:true}),{status:200})),/do not sign up again/);
+test('legacy successful response without currency reaches success', async () => {
+  const data = await handleResponse(new Response(JSON.stringify({ success: true }), { status: 200 }));
+  assert.equal(data.success, true);
 });
 
 test('server rejection and malformed responses still stop success', async () => {
@@ -84,14 +80,4 @@ test('inline classic scripts parse', () => {
     if (/\bsrc=|application\/ld\+json|type=["']module/.test(match[1])) continue;
     new vm.Script(match[2]);
   }
-});
-
-test('a missing backend protocol stops before POST rather than losing the choice', async () => {
-  const start=html.indexOf("                signupFailureStage = 'signup_request';");
-  const end=html.indexOf('                const response = await fetch',start);
-  const calls=[];
-  await assert.rejects(vm.runInNewContext('(async () => {'+html.slice(start,end)+'})()',{
-    signupFailureStage:'',fetch:async(url,options)=>{calls.push(options.method);return {ok:true,headers:new Headers()};}
-  }),/Company setup is being updated/);
-  assert.deepEqual(calls,['OPTIONS']);
 });

@@ -2,7 +2,7 @@
 
 **This folder is the live marketing site for www.flowiq.info.**
 
-- **Signup currency follow-up — 7 December:** [Matched currency signup preparation](docs/Website/2026-12-07_signup_currency_settings.md) restores the choice only with the new backend protocol; publication is held until backend qualification/deployment.
+- **Signup currency follow-up — 7 December:** [Prepared currency fix and compatibility recovery](docs/Website/2026-12-07_signup_currency_settings.md). The new currency form was published before its backend; restore the compatible form until backend CI/deployment/readback passes. The prepared feature is retained in Git history.
 
 - **Signup compatibility — 7 December:** [Restore the deployed signup contract](docs/Website/2026-12-07_signup_backend_compatibility.md). Removes the prematurely published currency requirement that blocks account creation. Local source fix; Quinten owns publication and customer testing.
 

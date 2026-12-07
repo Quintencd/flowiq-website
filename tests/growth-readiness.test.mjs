@@ -75,7 +75,7 @@ test('required fields and Turnstile remain enforced; validation receives structu
   assert.match(html, /validation_fields: Array.isArray/);
   assert.match(html, /assets\/signup-error-telemetry\.js/);
   assert.match(html, /isRepeatedRequiredFieldError/);
-  assert.match(html, /signupFailureStage = 'signup_request';\s+const currencyProtocol = await fetch/);
+  assert.match(html, /signupFailureStage = 'signup_request';\s+const response = await fetch/);
 });
 
 test('identical incomplete signup attempts emit one validation event per browser session', () => {
