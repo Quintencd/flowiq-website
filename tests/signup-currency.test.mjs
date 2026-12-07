@@ -85,3 +85,13 @@ test('inline classic scripts parse', () => {
     new vm.Script(match[2]);
   }
 });
+
+test('a missing backend protocol stops before POST rather than losing the choice', async () => {
+  const start=html.indexOf("                signupFailureStage = 'signup_request';");
+  const end=html.indexOf('                const response = await fetch',start);
+  const calls=[];
+  await assert.rejects(vm.runInNewContext('(async () => {'+html.slice(start,end)+'})()',{
+    signupFailureStage:'',fetch:async(url,options)=>{calls.push(options.method);return {ok:true,headers:new Headers()};}
+  }),/Company setup is being updated/);
+  assert.deepEqual(calls,['OPTIONS']);
+});

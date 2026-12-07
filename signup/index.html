@@ -1208,11 +1208,12 @@
                 }
 
                 // Special handling for FlowIQ custom selectors
-                if (fieldId === 'industry' || fieldId === 'employees' || fieldId === 'country' || fieldId === 'signupReferralSource') {
+                if (fieldId === 'industry' || fieldId === 'employees' || fieldId === 'country' || fieldId === 'baseCurrency' || fieldId === 'signupReferralSource') {
                     const config = {
                         industry: { buttonId: 'industryButton', wrapper: '[data-flowiq-select-for="industry"]', message: 'Please select your industry' },
                         employees: { buttonId: 'employeesButton', wrapper: '[data-flowiq-select-for="employees"]', message: 'Please select your company size' },
                         country: { buttonId: 'countryButton', wrapper: '[data-flowiq-select-for="country"]', message: 'Please select your country' },
+                        baseCurrency: { buttonId: 'baseCurrencyButton', wrapper: '[data-flowiq-select-for="baseCurrency"]', message: 'Please select your base currency' },
                         signupReferralSource: { buttonId: 'signupReferralSourceButton', wrapper: '[data-flowiq-select-for="signupReferralSource"]', message: 'Please select how you heard about FlowIQ' },
                     }[fieldId];
                     const customButton = config ? document.getElementById(config.buttonId) : null;
@@ -1274,11 +1275,12 @@
                     }
                 }
                 
-                if (fieldId === 'industry' || fieldId === 'employees' || fieldId === 'country' || fieldId === 'signupReferralSource') {
+                if (fieldId === 'industry' || fieldId === 'employees' || fieldId === 'country' || fieldId === 'baseCurrency' || fieldId === 'signupReferralSource') {
                     const config = {
                         industry: { buttonId: 'industryButton', wrapper: '[data-flowiq-select-for="industry"]' },
                         employees: { buttonId: 'employeesButton', wrapper: '[data-flowiq-select-for="employees"]' },
                         country: { buttonId: 'countryButton', wrapper: '[data-flowiq-select-for="country"]' },
+                        baseCurrency: { buttonId: 'baseCurrencyButton', wrapper: '[data-flowiq-select-for="baseCurrency"]' },
                         signupReferralSource: { buttonId: 'signupReferralSourceButton', wrapper: '[data-flowiq-select-for="signupReferralSource"]' },
                     }[fieldId];
                     const customButton = config ? document.getElementById(config.buttonId) : null;
