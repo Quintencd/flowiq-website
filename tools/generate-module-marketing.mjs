@@ -337,7 +337,7 @@ ${sharedHead({
 fs.writeFileSync(path.join(root, 'modules.html'), renderDirectory())
 fs.mkdirSync(path.join(root, 'modules'), { recursive: true })
 for (const entry of modules) {
-  fs.writeFileSync(path.join(root, 'modules', `${entry.slug}.html`), renderDetail(entry).replace(/[ \t]+$/gm, ''))
+  fs.writeFileSync(path.join(root, 'modules', `${entry.slug}.html`), renderDetail(entry))
 }
 
 for (const sitemapName of ['sitemap.xml', path.join('public', 'sitemap.xml')]) {
