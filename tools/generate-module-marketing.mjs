@@ -5,6 +5,7 @@ import { categoryLabels, moduleBySlug, modules } from './module-catalog.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const today = '2026-08-17'
+const catalogueUpdatedAt = modules.map((entry) => entry.updatedAt || today).sort().at(-1)
 
 const escapeHtml = (value = '') => String(value)
   .replaceAll('&', '&amp;')
@@ -336,7 +337,7 @@ ${sharedHead({
 fs.writeFileSync(path.join(root, 'modules.html'), renderDirectory())
 fs.mkdirSync(path.join(root, 'modules'), { recursive: true })
 for (const entry of modules) {
-  fs.writeFileSync(path.join(root, 'modules', `${entry.slug}.html`), renderDetail(entry))
+  fs.writeFileSync(path.join(root, 'modules', `${entry.slug}.html`), renderDetail(entry).replace(/[ \t]+$/gm, ''))
 }
 
 for (const sitemapName of ['sitemap.xml', path.join('public', 'sitemap.xml')]) {
@@ -344,10 +345,10 @@ for (const sitemapName of ['sitemap.xml', path.join('public', 'sitemap.xml')]) {
   let sitemap = fs.readFileSync(sitemapPath, 'utf8')
   sitemap = sitemap.replace(
     /  <url><loc>https:\/\/www\.flowiq\.info\/modules\.html<\/loc><lastmod>[^<]+<\/lastmod><\/url>/,
-    `  <url><loc>https://www.flowiq.info/modules.html</loc><lastmod>${today}</lastmod></url>`,
+    `  <url><loc>https://www.flowiq.info/modules.html</loc><lastmod>${catalogueUpdatedAt}</lastmod></url>`,
   )
   sitemap = sitemap.replace(/\n  <url><loc>https:\/\/www\.flowiq\.info\/modules\/[^<]+<\/loc><lastmod>[^<]+<\/lastmod><\/url>/g, '')
-  const moduleUrls = modules.map((entry) => `  <url><loc>https://www.flowiq.info${urlFor(entry)}</loc><lastmod>${today}</lastmod></url>`).join('\n')
+  const moduleUrls = modules.map((entry) => `  <url><loc>https://www.flowiq.info${urlFor(entry)}</loc><lastmod>${entry.updatedAt || today}</lastmod></url>`).join('\n')
   sitemap = sitemap.replace('\n</urlset>', `\n${moduleUrls}\n</urlset>`)
   fs.writeFileSync(sitemapPath, sitemap)
 }

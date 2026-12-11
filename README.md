@@ -8,6 +8,8 @@
 
 - **AI Automation price — live:** [R590/month rollout closure](docs/Website/2026-12-01_ai_automation_price_alignment.md). Published website/app feeds and deployed billing use R590/month (R6,372 annual) for new paid AI add-ons; final evidence and exact limits are recorded.
 
+- **PayFast Collections — R350/month:** [Module page, pricing and calculator handoff](docs/Website/2026-12-11_payfast_collections.md). Uses each organisation’s own merchant account; sandbox onboarding and launch gates remain separate.
+
 ## Workspace and Deploy Workflow
 
 - Local folder: `/Users/quintenmac/dev/FreightIQ/flowiq_website`

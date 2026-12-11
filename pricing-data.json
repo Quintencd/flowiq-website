@@ -546,6 +546,24 @@
           ],
           "tier_group": null,
           "tier_label": null
+        },
+        "payfast_collections": {
+          "name": "PayFast Collections",
+          "price": 350,
+          "price_usd": null,
+          "annual_price": 3780,
+          "annual_price_usd": null,
+          "annual_discount_percent": 10,
+          "limit": 1,
+          "unit": "organisation",
+          "description": "Collect recurring client payments through your own PayFast merchant account. PayFast processing fees are separate.",
+          "value_points": [
+            "Email branded subscription approval links from each customer record",
+            "Automatically invoice, record payments and reconcile PayFast fees and payouts",
+            "Secure merchant settings with your organisation\u2019s VAT treatment"
+          ],
+          "tier_group": null,
+          "tier_label": null
         }
       }
     },
@@ -928,6 +946,24 @@
             "Adds fast stocktake and physical movement evidence without replacing InventoryIQ stock controls",
             "Keeps RFID reads review-gated so FIFO, transfers, invoices, and accounting are not auto-changed by noisy reads",
             "Supports handheld readers first and fixed dock-door or factory-exit readers after site testing"
+          ],
+          "tier_group": null,
+          "tier_label": null
+        },
+        "payfast_collections": {
+          "name": "PayFast Collections",
+          "price": 350,
+          "price_usd": null,
+          "annual_price": 3780,
+          "annual_price_usd": null,
+          "annual_discount_percent": 10,
+          "limit": 1,
+          "unit": "organisation",
+          "description": "Collect recurring client payments through your own PayFast merchant account. PayFast processing fees are separate.",
+          "value_points": [
+            "Email branded subscription approval links from each customer record",
+            "Automatically invoice, record payments and reconcile PayFast fees and payouts",
+            "Secure merchant settings with your organisation\u2019s VAT treatment"
           ],
           "tier_group": null,
           "tier_label": null
@@ -1351,6 +1387,24 @@
             "Adds fast stocktake and physical movement evidence without replacing InventoryIQ stock controls",
             "Keeps RFID reads review-gated so FIFO, transfers, invoices, and accounting are not auto-changed by noisy reads",
             "Supports handheld readers first and fixed dock-door or factory-exit readers after site testing"
+          ],
+          "tier_group": null,
+          "tier_label": null
+        },
+        "payfast_collections": {
+          "name": "PayFast Collections",
+          "price": 350,
+          "price_usd": null,
+          "annual_price": 3780,
+          "annual_price_usd": null,
+          "annual_discount_percent": 10,
+          "limit": 1,
+          "unit": "organisation",
+          "description": "Collect recurring client payments through your own PayFast merchant account. PayFast processing fees are separate.",
+          "value_points": [
+            "Email branded subscription approval links from each customer record",
+            "Automatically invoice, record payments and reconcile PayFast fees and payouts",
+            "Secure merchant settings with your organisation\u2019s VAT treatment"
           ],
           "tier_group": null,
           "tier_label": null
@@ -1784,6 +1838,24 @@
           ],
           "tier_group": null,
           "tier_label": null
+        },
+        "payfast_collections": {
+          "name": "PayFast Collections",
+          "price": 350,
+          "price_usd": null,
+          "annual_price": 3780,
+          "annual_price_usd": null,
+          "annual_discount_percent": 10,
+          "limit": 1,
+          "unit": "organisation",
+          "description": "Collect recurring client payments through your own PayFast merchant account. PayFast processing fees are separate.",
+          "value_points": [
+            "Email branded subscription approval links from each customer record",
+            "Automatically invoice, record payments and reconcile PayFast fees and payouts",
+            "Secure merchant settings with your organisation\u2019s VAT treatment"
+          ],
+          "tier_group": null,
+          "tier_label": null
         }
       }
     },
@@ -2182,6 +2254,24 @@
           ],
           "tier_group": null,
           "tier_label": null
+        },
+        "payfast_collections": {
+          "name": "PayFast Collections",
+          "price": 350,
+          "price_usd": null,
+          "annual_price": 3780,
+          "annual_price_usd": null,
+          "annual_discount_percent": 10,
+          "limit": 1,
+          "unit": "organisation",
+          "description": "Collect recurring client payments through your own PayFast merchant account. PayFast processing fees are separate.",
+          "value_points": [
+            "Email branded subscription approval links from each customer record",
+            "Automatically invoice, record payments and reconcile PayFast fees and payouts",
+            "Secure merchant settings with your organisation\u2019s VAT treatment"
+          ],
+          "tier_group": null,
+          "tier_label": null
         }
       }
     },
@@ -2549,6 +2639,24 @@
           ],
           "tier_group": null,
           "tier_label": null
+        },
+        "payfast_collections": {
+          "name": "PayFast Collections",
+          "price": 350,
+          "price_usd": null,
+          "annual_price": 3780,
+          "annual_price_usd": null,
+          "annual_discount_percent": 10,
+          "limit": 1,
+          "unit": "organisation",
+          "description": "Collect recurring client payments through your own PayFast merchant account. PayFast processing fees are separate.",
+          "value_points": [
+            "Email branded subscription approval links from each customer record",
+            "Automatically invoice, record payments and reconcile PayFast fees and payouts",
+            "Secure merchant settings with your organisation\u2019s VAT treatment"
+          ],
+          "tier_group": null,
+          "tier_label": null
         }
       }
     },
@@ -2864,6 +2972,24 @@
             "Adds fast stocktake and physical movement evidence without replacing InventoryIQ stock controls",
             "Keeps RFID reads review-gated so FIFO, transfers, invoices, and accounting are not auto-changed by noisy reads",
             "Supports handheld readers first and fixed dock-door or factory-exit readers after site testing"
+          ],
+          "tier_group": null,
+          "tier_label": null
+        },
+        "payfast_collections": {
+          "name": "PayFast Collections",
+          "price": 350,
+          "price_usd": null,
+          "annual_price": 3780,
+          "annual_price_usd": null,
+          "annual_discount_percent": 10,
+          "limit": 1,
+          "unit": "organisation",
+          "description": "Collect recurring client payments through your own PayFast merchant account. PayFast processing fees are separate.",
+          "value_points": [
+            "Email branded subscription approval links from each customer record",
+            "Automatically invoice, record payments and reconcile PayFast fees and payouts",
+            "Secure merchant settings with your organisation\u2019s VAT treatment"
           ],
           "tier_group": null,
           "tier_label": null

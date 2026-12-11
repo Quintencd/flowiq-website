@@ -15,6 +15,7 @@
     forecasting_intelligence_pack: 'forecastiq_advanced'
   };
   const moduleNotes = {
+    payfast_collections: 'Own PayFast merchant account · processing fees separate',
     trade_portal: 'Requires PriceIQ · assisted rollout',
     jobiq_addon: 'Assisted onboarding',
     [posiqAddOnKey]: 'Enter 0 to skip'
@@ -187,6 +188,7 @@
       projects.append(create('legend', '', 'ProjectsIQ tier'));
       projects.append(optionRow('no-projects', { name: 'No ProjectsIQ add-on' }, 'radio'));
       for (const key of moduleKeys) {
+        if (key === 'payfast_collections' && catalogue.currency === 'USD') { quantities.delete(key); continue; }
         const offer = plan.add_ons?.[key];
         if (!offer || key === posiqAddOnKey) continue;
         if (offer.tier_group === 'projectsiq') {

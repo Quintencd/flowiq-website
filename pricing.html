@@ -496,6 +496,7 @@
     }
 
     const addOnOrder = [
+      'payfast_collections',
       'ai_auto_capture',
       'forecasting_intelligence_pack',
       'ecom_pack',
@@ -519,6 +520,7 @@
     const MARKETING_USD_RATE = 18.5;
     const INDUSTRY_RECOMMENDATION_TOOLTIP = 'Based on common module combinations selected by similar businesses.';
     const addOnCategoryLabels = {
+      payfast_collections: 'Client collections',
       agentsiq_usage_pack: 'AI',
       ai_auto_capture: 'AI automation',
       forecasting_intelligence_pack: 'Forecasting',
@@ -656,6 +658,10 @@
     }
 
     const addOnFallbackCopy = {
+      payfast_collections: {
+        name: 'PayFast Collections',
+        value_points: ['Client-approved recurring payments through your own PayFast merchant account', 'Paid invoices, processing fees and supported bank payouts reconciled in FlowIQ', 'Organisation VAT settings respected; PayFast processing fees are separate']
+      },
       ai_auto_capture: {
         name: 'AI Auto Capture documents + voice notes',
         value_points: ['Captures invoices, purchase orders, bills, slips, imports and SalesIQ voice notes', 'Includes AgentsIQ proactive checks and follow-up workflows']
@@ -756,6 +762,7 @@
       const recommendedSet = new Set(recommendedKeys);
       const cards = sortedAddOnKeysByIndustry(addOnOrder)
         .map((addOnKey) => {
+          if (addOnKey === 'payfast_collections' && pricingCurrencyState.selected === 'USD') return '';
           const addOn = getRepresentativeAddOn(addOnKey);
           if (!addOn) return '';
           const fallback = addOnFallbackCopy[addOnKey] || {};
@@ -1025,6 +1032,7 @@
         { type: 'row', label: 'Forecasting Intelligence', get: (p) => addOnAvailabilityLabel(p, 'forecasting_intelligence_pack', hasFeature(p, 'forecastiq') || hasFeature(p, 'forecastiq_advanced')), center: true },
         { type: 'row', label: 'AI Automation Suite', get: (p) => addOnAvailabilityLabel(p, 'ai_auto_capture', hasFeature(p, 'agentsiq')), center: true },
         { type: 'row', label: 'Manufacturing & Kitsets (BOM)', get: (p) => hasManufacturingKitsets(p) ? '✓' : '—', tick: true, center: true },
+        { type: 'row', label: 'PayFast Collections (own merchant account)', get: (p) => pricingCurrencyState.selected === 'USD' ? '—' : addOnAvailabilityLabel(p, 'payfast_collections'), center: true },
         { type: 'row', label: 'BankingIQ payments, beneficiaries & approvals', get: (p) => addOnAvailabilityLabel(p, 'bankingiq_addon', hasFeature(p, 'bankingiq')), center: true },
         { type: 'row', label: 'BankingIQ automated reconciliation & cash-flow intelligence', get: (p) => addOnAvailabilityLabel(p, 'bankingiq_addon', hasAdvancedReconciliation(p)), center: true },
         {
