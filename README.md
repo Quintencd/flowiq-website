@@ -1,5 +1,7 @@
 # FlowIQ marketing site (flowiq.info) — canonical source
 
+- **Asset Management — prepared 11 December:** [R590 paid module and client presentation](docs/Website/2026-12-11_asset_management.md). Pricing, estimator, module directory/detail page and mobile checks complete locally; matching app/backend release and Quinten publication remain required.
+
 **This folder is the live marketing site for www.flowiq.info.**
 
 - **Signup currency follow-up — 7 December:** [Prepared currency fix and compatibility recovery](docs/Website/2026-12-07_signup_currency_settings.md). The new currency form was published before its backend; restore the compatible form until backend CI/deployment/readback passes. The prepared feature is retained in Git history.

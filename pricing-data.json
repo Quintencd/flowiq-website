@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T15:32:04.015Z",
+  "generated_at_utc": "2026-12-11T10:31:24.872Z",
   "source": "src/config/subscriptionPlans.js",
   "plan_order": [
     "starter_lite",
@@ -564,6 +564,24 @@
           ],
           "tier_group": null,
           "tier_label": null
+        },
+        "assetiq_addon": {
+          "name": "Asset Management",
+          "price": 590,
+          "price_usd": null,
+          "annual_price": 6372,
+          "annual_price_usd": null,
+          "annual_discount_percent": 10,
+          "limit": 1,
+          "unit": "organisation",
+          "description": "No VAT added. Asset register, annual depreciation, verification, disposals and accounting reports.",
+          "value_points": [
+            "R590 per company per month; no VAT added",
+            "Automatically register eligible purchases without recording their cost twice",
+            "Manage annual depreciation, locations, verification and asset history in one place"
+          ],
+          "tier_group": null,
+          "tier_label": null
         }
       }
     },
@@ -964,6 +982,24 @@
             "Email branded subscription approval links from each customer record",
             "Automatically invoice, record payments and reconcile PayFast fees and payouts",
             "Secure merchant settings with your organisation\u2019s VAT treatment"
+          ],
+          "tier_group": null,
+          "tier_label": null
+        },
+        "assetiq_addon": {
+          "name": "Asset Management",
+          "price": 590,
+          "price_usd": null,
+          "annual_price": 6372,
+          "annual_price_usd": null,
+          "annual_discount_percent": 10,
+          "limit": 1,
+          "unit": "organisation",
+          "description": "No VAT added. Asset register, annual depreciation, verification, disposals and accounting reports.",
+          "value_points": [
+            "R590 per company per month; no VAT added",
+            "Automatically register eligible purchases without recording their cost twice",
+            "Manage annual depreciation, locations, verification and asset history in one place"
           ],
           "tier_group": null,
           "tier_label": null
@@ -1405,6 +1441,24 @@
             "Email branded subscription approval links from each customer record",
             "Automatically invoice, record payments and reconcile PayFast fees and payouts",
             "Secure merchant settings with your organisation\u2019s VAT treatment"
+          ],
+          "tier_group": null,
+          "tier_label": null
+        },
+        "assetiq_addon": {
+          "name": "Asset Management",
+          "price": 590,
+          "price_usd": null,
+          "annual_price": 6372,
+          "annual_price_usd": null,
+          "annual_discount_percent": 10,
+          "limit": 1,
+          "unit": "organisation",
+          "description": "No VAT added. Asset register, annual depreciation, verification, disposals and accounting reports.",
+          "value_points": [
+            "R590 per company per month; no VAT added",
+            "Automatically register eligible purchases without recording their cost twice",
+            "Manage annual depreciation, locations, verification and asset history in one place"
           ],
           "tier_group": null,
           "tier_label": null
@@ -1856,6 +1910,24 @@
           ],
           "tier_group": null,
           "tier_label": null
+        },
+        "assetiq_addon": {
+          "name": "Asset Management",
+          "price": 590,
+          "price_usd": null,
+          "annual_price": 6372,
+          "annual_price_usd": null,
+          "annual_discount_percent": 10,
+          "limit": 1,
+          "unit": "organisation",
+          "description": "No VAT added. Asset register, annual depreciation, verification, disposals and accounting reports.",
+          "value_points": [
+            "R590 per company per month; no VAT added",
+            "Automatically register eligible purchases without recording their cost twice",
+            "Manage annual depreciation, locations, verification and asset history in one place"
+          ],
+          "tier_group": null,
+          "tier_label": null
         }
       }
     },
@@ -2272,6 +2344,24 @@
           ],
           "tier_group": null,
           "tier_label": null
+        },
+        "assetiq_addon": {
+          "name": "Asset Management",
+          "price": 590,
+          "price_usd": null,
+          "annual_price": 6372,
+          "annual_price_usd": null,
+          "annual_discount_percent": 10,
+          "limit": 1,
+          "unit": "organisation",
+          "description": "No VAT added. Asset register, annual depreciation, verification, disposals and accounting reports.",
+          "value_points": [
+            "R590 per company per month; no VAT added",
+            "Automatically register eligible purchases without recording their cost twice",
+            "Manage annual depreciation, locations, verification and asset history in one place"
+          ],
+          "tier_group": null,
+          "tier_label": null
         }
       }
     },
@@ -2657,6 +2747,24 @@
           ],
           "tier_group": null,
           "tier_label": null
+        },
+        "assetiq_addon": {
+          "name": "Asset Management",
+          "price": 590,
+          "price_usd": null,
+          "annual_price": 6372,
+          "annual_price_usd": null,
+          "annual_discount_percent": 10,
+          "limit": 1,
+          "unit": "organisation",
+          "description": "No VAT added. Asset register, annual depreciation, verification, disposals and accounting reports.",
+          "value_points": [
+            "R590 per company per month; no VAT added",
+            "Automatically register eligible purchases without recording their cost twice",
+            "Manage annual depreciation, locations, verification and asset history in one place"
+          ],
+          "tier_group": null,
+          "tier_label": null
         }
       }
     },
@@ -2990,6 +3098,24 @@
             "Email branded subscription approval links from each customer record",
             "Automatically invoice, record payments and reconcile PayFast fees and payouts",
             "Secure merchant settings with your organisation\u2019s VAT treatment"
+          ],
+          "tier_group": null,
+          "tier_label": null
+        },
+        "assetiq_addon": {
+          "name": "Asset Management",
+          "price": 590,
+          "price_usd": null,
+          "annual_price": 6372,
+          "annual_price_usd": null,
+          "annual_discount_percent": 10,
+          "limit": 1,
+          "unit": "organisation",
+          "description": "No VAT added. Asset register, annual depreciation, verification, disposals and accounting reports.",
+          "value_points": [
+            "R590 per company per month; no VAT added",
+            "Automatically register eligible purchases without recording their cost twice",
+            "Manage annual depreciation, locations, verification and asset history in one place"
           ],
           "tier_group": null,
           "tier_label": null

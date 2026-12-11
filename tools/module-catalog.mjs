@@ -22,6 +22,19 @@ export const categoryLabels = {
 
 export const modules = [
   module({
+    slug: 'assetiq', name: 'Asset Management', category: specialist, type: 'Add-on', updatedAt: '2026-12-11', icon: 'building-2',
+    tagline: 'Know what you own, where it is and what it is worth.',
+    summary: 'Manage fixed assets in one connected register for R590 per company per month, with no VAT added. Link eligible PurchaseIQ bills, review annual depreciation, verify assets by location or department and retain a clear accounting history. Available in the South African rand price book.',
+    benefit: 'Keep asset records and the accounts connected without rebuilding lists every year or recording purchase costs twice.',
+    image: '/assets/img/generated/finance-decision-story-960.webp', imageAlt: 'Connected asset management and financial reporting',
+    features: ['R590 per company per month; no VAT added', 'Automatic registration from opted-in asset GL accounts', 'Annual depreciation using a percentage of remaining value', 'Locations, departments, custodians and estimated resale values', 'Annual physical asset verification and exception review', 'Separate fully depreciated and disposal history', 'Opening asset import, exports and reconciliation to the accounts', 'Named-user editing, verification and posting responsibilities'],
+    workflow: ['Add Asset Management to your FlowIQ subscription', 'Configure asset accounts and import reviewed opening assets', 'Register purchases and maintain asset details', 'Verify holdings, preview annual depreciation and confirm posting'],
+    outcomes: ['Less duplicate administration', 'Clearer year-end asset values', 'Retained ownership and accounting history'],
+    connects: ['purchaseiq', 'accountingiq', 'reportsiq'],
+  }),
+
+
+  module({
     slug: 'dashboardiq',
     name: 'DashboardIQ',
     category: core,

@@ -496,6 +496,7 @@
     }
 
     const addOnOrder = [
+      'assetiq_addon',
       'payfast_collections',
       'ai_auto_capture',
       'forecasting_intelligence_pack',
@@ -520,6 +521,7 @@
     const MARKETING_USD_RATE = 18.5;
     const INDUSTRY_RECOMMENDATION_TOOLTIP = 'Based on common module combinations selected by similar businesses.';
     const addOnCategoryLabels = {
+      assetiq_addon: 'Asset management',
       payfast_collections: 'Client collections',
       agentsiq_usage_pack: 'AI',
       ai_auto_capture: 'AI automation',
@@ -658,6 +660,7 @@
     }
 
     const addOnFallbackCopy = {
+      assetiq_addon: { name: 'Asset Management', value_points: ['Automatic registration from eligible PurchaseIQ bills', 'Annual depreciation, asset verification and retained history', 'R590 per company per month; no VAT added'] },
       payfast_collections: {
         name: 'PayFast Collections',
         value_points: ['Client-approved recurring payments through your own PayFast merchant account', 'Paid invoices, processing fees and supported bank payouts reconciled in FlowIQ', 'Organisation VAT settings respected; PayFast processing fees are separate']
@@ -763,6 +766,7 @@
       const cards = sortedAddOnKeysByIndustry(addOnOrder)
         .map((addOnKey) => {
           if (addOnKey === 'payfast_collections' && pricingCurrencyState.selected === 'USD') return '';
+          if (addOnKey === 'assetiq_addon' && pricingCurrencyState.selected === 'USD') return '';
           const addOn = getRepresentativeAddOn(addOnKey);
           if (!addOn) return '';
           const fallback = addOnFallbackCopy[addOnKey] || {};
@@ -1033,6 +1037,7 @@
         { type: 'row', label: 'AI Automation Suite', get: (p) => addOnAvailabilityLabel(p, 'ai_auto_capture', hasFeature(p, 'agentsiq')), center: true },
         { type: 'row', label: 'Manufacturing & Kitsets (BOM)', get: (p) => hasManufacturingKitsets(p) ? '✓' : '—', tick: true, center: true },
         { type: 'row', label: 'PayFast Collections (own merchant account)', get: (p) => pricingCurrencyState.selected === 'USD' ? '—' : addOnAvailabilityLabel(p, 'payfast_collections'), center: true },
+        { type: 'row', label: 'Asset Management — register, annual depreciation & verification', get: (p) => pricingCurrencyState.selected === 'USD' ? '—' : addOnAvailabilityLabel(p, 'assetiq_addon'), center: true },
         { type: 'row', label: 'BankingIQ payments, beneficiaries & approvals', get: (p) => addOnAvailabilityLabel(p, 'bankingiq_addon', hasFeature(p, 'bankingiq')), center: true },
         { type: 'row', label: 'BankingIQ automated reconciliation & cash-flow intelligence', get: (p) => addOnAvailabilityLabel(p, 'bankingiq_addon', hasAdvancedReconciliation(p)), center: true },
         {

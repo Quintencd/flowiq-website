@@ -188,6 +188,7 @@
       projects.append(create('legend', '', 'ProjectsIQ tier'));
       projects.append(optionRow('no-projects', { name: 'No ProjectsIQ add-on' }, 'radio'));
       for (const key of moduleKeys) {
+        if (key === 'assetiq_addon' && catalogue.currency === 'USD') { quantities.delete(key); continue; }
         if (key === 'payfast_collections' && catalogue.currency === 'USD') { quantities.delete(key); continue; }
         const offer = plan.add_ons?.[key];
         if (!offer || key === posiqAddOnKey) continue;
