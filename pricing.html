@@ -307,6 +307,24 @@
       </div>
     </section>
 
+    <section id="whatsapp-for-business" class="mx-auto max-w-7xl px-4 pb-8 sm:px-6 lg:px-8" aria-labelledby="whatsapp-for-business-title">
+      <div class="flex flex-col gap-5 rounded-2xl border border-emerald-200 bg-emerald-50/70 p-6 md:flex-row md:items-center md:justify-between">
+        <div class="max-w-2xl">
+          <h2 id="whatsapp-for-business-title" class="text-2xl font-black tracking-tight text-slate-900">WhatsApp for your business</h2>
+          <p class="mt-2 text-sm leading-6 text-slate-700">
+            Add WhatsApp messaging to your FlowIQ subscription, then follow the setup in Settings to connect a new business number. Let customers know their invoices, quotes and pro forma documents are ready.
+          </p>
+          <p class="mt-2 text-sm leading-6 text-slate-700">
+            Already use your number in WhatsApp or with another service? Ask us to check its setup before you buy. PDF attachments use the manual WhatsApp option. Meta messaging charges are billed separately.
+          </p>
+        </div>
+        <a href="/book-demo?source=whatsapp_addon&amp;plan=whatsapp"
+          class="inline-flex min-h-11 shrink-0 items-center justify-center self-start rounded-xl bg-slate-900 px-5 py-3 text-center text-sm font-bold text-white hover:bg-slate-800 md:self-auto">
+          Ask about WhatsApp setup
+        </a>
+      </div>
+    </section>
+
     <!-- Trust Signals -->
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
       <div class="grid md:grid-cols-3 gap-6 text-center">
@@ -496,6 +514,7 @@
     }
 
     const addOnOrder = [
+      'messaging_pack',
       'assetiq_addon',
       'payfast_collections',
       'ai_auto_capture',
@@ -521,6 +540,7 @@
     const MARKETING_USD_RATE = 18.5;
     const INDUSTRY_RECOMMENDATION_TOOLTIP = 'Based on common module combinations selected by similar businesses.';
     const addOnCategoryLabels = {
+      messaging_pack: 'Customer messages',
       assetiq_addon: 'Asset management',
       payfast_collections: 'Client collections',
       agentsiq_usage_pack: 'AI',
@@ -660,6 +680,7 @@
     }
 
     const addOnFallbackCopy = {
+      messaging_pack: { name: 'WhatsApp messaging', value_points: ['Guided setup for a new business number in Settings', 'Send approved invoice, quote and pro forma updates from FlowIQ', 'Meta messaging charges are billed separately'] },
       assetiq_addon: { name: 'Asset Management', value_points: ['Automatic registration from eligible PurchaseIQ bills', 'Annual depreciation, asset verification and retained history', 'R590 per company per month; no VAT added'] },
       payfast_collections: {
         name: 'PayFast Collections',

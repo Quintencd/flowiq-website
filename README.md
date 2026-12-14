@@ -1,5 +1,7 @@
 # FlowIQ marketing site (flowiq.info) — canonical source
 
+- **WhatsApp messaging — prepared 14 December:** the pricing catalogue includes the existing R250/month (USD19/month) add-on. Settings guides new-number connection, approved document messages and customer permission. Existing WhatsApp numbers require a setup check before purchase; PDF attachments use the manual option and Meta usage is separate. New-purchase checkout remains blocked by the server until the dedicated setup configuration and release qualify. App/website publication and live delivery are pending. Customer Desk stays held. This repo has no new deployment action.
+
 - **Asset Management — prepared 11 December:** [R590 paid module and client presentation](docs/Website/2026-12-11_asset_management.md). Pricing, estimator, module directory/detail page and mobile checks complete locally; matching app/backend release and Quinten publication remain required.
 
 **This folder is the live marketing site for www.flowiq.info.**

@@ -29,14 +29,16 @@ test('unfinished Business Units offer is retained but not publicly discoverable'
   assert.match(redirects, /from = "\/modules\/business-units\.html"\s+to = "\/modules\.html"\s+status = 302\s+force = true/);
 });
 
-test('unfinished add-ons are absent from public pricing', () => {
+test('Business Units stays absent while WhatsApp messaging has a discoverable paid offer', () => {
   const pricing = read('pricing.html');
   const payload = JSON.parse(read('pricing-data.json'));
 
-  assert.doesNotMatch(pricing, /Messaging Pack|messaging_pack|WhatsApp messaging/);
+  assert.match(pricing, /messaging_pack/);
+  assert.match(pricing, /Already use your number in WhatsApp/);
   assert.doesNotMatch(pricing, /Business Units|business_units/);
   for (const plan of Object.values(payload.plans || {})) {
-    assert.equal(plan?.add_ons?.messaging_pack, undefined);
+    assert.equal(plan?.add_ons?.messaging_pack?.name, 'WhatsApp messaging');
+    assert.equal(plan?.add_ons?.messaging_pack?.price, 250);
     assert.equal(plan?.add_ons?.business_units, undefined);
   }
   for (const industry of payload?.industry_module_recommendations?.industries || []) {
