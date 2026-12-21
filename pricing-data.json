@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T18:57:59.095Z",
+  "generated_at_utc": "2026-12-16T14:39:17.150821+00:00",
   "source": "src/config/subscriptionPlans.js",
   "plan_order": [
     "starter_lite",
@@ -574,9 +574,9 @@
           "annual_discount_percent": 10,
           "limit": 1,
           "unit": "organisation",
-          "description": "No VAT added. Asset register, annual depreciation, verification, disposals and accounting reports.",
+          "description": "Asset register, annual depreciation, verification, disposals and accounting reports.",
           "value_points": [
-            "R590 per company per month; no VAT added",
+            "R590 per company per month",
             "Automatically register eligible purchases without recording their cost twice",
             "Manage annual depreciation, locations, verification and asset history in one place"
           ],
@@ -592,11 +592,15 @@
           "annual_discount_percent": 10,
           "limit": 1,
           "unit": "workspace",
-          "description": "Send approved invoice and quote updates from FlowIQ. Guided setup supports a new dedicated number. Ask us before buying if your number is already used in WhatsApp. PDF attachments use the manual WhatsApp option. Meta messaging charges are billed separately.",
+          "description": "Keep sales conversations, documents, supplier follow-ups, job updates and customer statements together in FlowIQ. One paid add-on for the modules in your plan, with guided number setup in Settings. Meta messaging charges are billed separately.",
           "value_points": [
-            "Tell customers their invoices, quotes and pro forma documents are ready",
-            "Connect a new business number with a guided setup in Settings",
-            "Your FlowIQ subscription and Meta messaging charges are shown separately"
+            "SalesIQ: conversations and follow-ups linked to each sales opportunity",
+            "InvoiceIQ & PurchaseIQ: share quotes, pro formas, invoices and purchase orders",
+            "ImportIQ: supplier messages, shipment follow-ups and reviewed documents",
+            "JobIQ: customer and technician messages, job documents and work-finished updates",
+            "AccountingIQ: customer statements and replies kept with the customer account",
+            "Connect each team member’s eligible business number, with a company number for supported document messages",
+            "Guided setup in Settings, saved history, team permissions, conversation handovers and safe disconnection"
           ],
           "tier_group": null,
           "tier_label": null
@@ -1013,9 +1017,9 @@
           "annual_discount_percent": 10,
           "limit": 1,
           "unit": "organisation",
-          "description": "No VAT added. Asset register, annual depreciation, verification, disposals and accounting reports.",
+          "description": "Asset register, annual depreciation, verification, disposals and accounting reports.",
           "value_points": [
-            "R590 per company per month; no VAT added",
+            "R590 per company per month",
             "Automatically register eligible purchases without recording their cost twice",
             "Manage annual depreciation, locations, verification and asset history in one place"
           ],
@@ -1031,11 +1035,15 @@
           "annual_discount_percent": 10,
           "limit": 1,
           "unit": "workspace",
-          "description": "Send approved invoice and quote updates from FlowIQ. Guided setup supports a new dedicated number. Ask us before buying if your number is already used in WhatsApp. PDF attachments use the manual WhatsApp option. Meta messaging charges are billed separately.",
+          "description": "Keep sales conversations, documents, supplier follow-ups, job updates and customer statements together in FlowIQ. One paid add-on for the modules in your plan, with guided number setup in Settings. Meta messaging charges are billed separately.",
           "value_points": [
-            "Tell customers their invoices, quotes and pro forma documents are ready",
-            "Connect a new business number with a guided setup in Settings",
-            "Your FlowIQ subscription and Meta messaging charges are shown separately"
+            "SalesIQ: conversations and follow-ups linked to each sales opportunity",
+            "InvoiceIQ & PurchaseIQ: share quotes, pro formas, invoices and purchase orders",
+            "ImportIQ: supplier messages, shipment follow-ups and reviewed documents",
+            "JobIQ: customer and technician messages, job documents and work-finished updates",
+            "AccountingIQ: customer statements and replies kept with the customer account",
+            "Connect each team member’s eligible business number, with a company number for supported document messages",
+            "Guided setup in Settings, saved history, team permissions, conversation handovers and safe disconnection"
           ],
           "tier_group": null,
           "tier_label": null
@@ -1490,9 +1498,9 @@
           "annual_discount_percent": 10,
           "limit": 1,
           "unit": "organisation",
-          "description": "No VAT added. Asset register, annual depreciation, verification, disposals and accounting reports.",
+          "description": "Asset register, annual depreciation, verification, disposals and accounting reports.",
           "value_points": [
-            "R590 per company per month; no VAT added",
+            "R590 per company per month",
             "Automatically register eligible purchases without recording their cost twice",
             "Manage annual depreciation, locations, verification and asset history in one place"
           ],
@@ -1508,11 +1516,15 @@
           "annual_discount_percent": 10,
           "limit": 1,
           "unit": "workspace",
-          "description": "Send approved invoice and quote updates from FlowIQ. Guided setup supports a new dedicated number. Ask us before buying if your number is already used in WhatsApp. PDF attachments use the manual WhatsApp option. Meta messaging charges are billed separately.",
+          "description": "Keep sales conversations, documents, supplier follow-ups, job updates and customer statements together in FlowIQ. One paid add-on for the modules in your plan, with guided number setup in Settings. Meta messaging charges are billed separately.",
           "value_points": [
-            "Tell customers their invoices, quotes and pro forma documents are ready",
-            "Connect a new business number with a guided setup in Settings",
-            "Your FlowIQ subscription and Meta messaging charges are shown separately"
+            "SalesIQ: conversations and follow-ups linked to each sales opportunity",
+            "InvoiceIQ & PurchaseIQ: share quotes, pro formas, invoices and purchase orders",
+            "ImportIQ: supplier messages, shipment follow-ups and reviewed documents",
+            "JobIQ: customer and technician messages, job documents and work-finished updates",
+            "AccountingIQ: customer statements and replies kept with the customer account",
+            "Connect each team member’s eligible business number, with a company number for supported document messages",
+            "Guided setup in Settings, saved history, team permissions, conversation handovers and safe disconnection"
           ],
           "tier_group": null,
           "tier_label": null
@@ -1974,9 +1986,9 @@
           "annual_discount_percent": 10,
           "limit": 1,
           "unit": "organisation",
-          "description": "No VAT added. Asset register, annual depreciation, verification, disposals and accounting reports.",
+          "description": "Asset register, annual depreciation, verification, disposals and accounting reports.",
           "value_points": [
-            "R590 per company per month; no VAT added",
+            "R590 per company per month",
             "Automatically register eligible purchases without recording their cost twice",
             "Manage annual depreciation, locations, verification and asset history in one place"
           ],
@@ -1992,11 +2004,15 @@
           "annual_discount_percent": 10,
           "limit": 1,
           "unit": "workspace",
-          "description": "Send approved invoice and quote updates from FlowIQ. Guided setup supports a new dedicated number. Ask us before buying if your number is already used in WhatsApp. PDF attachments use the manual WhatsApp option. Meta messaging charges are billed separately.",
+          "description": "Keep sales conversations, documents, supplier follow-ups, job updates and customer statements together in FlowIQ. One paid add-on for the modules in your plan, with guided number setup in Settings. Meta messaging charges are billed separately.",
           "value_points": [
-            "Tell customers their invoices, quotes and pro forma documents are ready",
-            "Connect a new business number with a guided setup in Settings",
-            "Your FlowIQ subscription and Meta messaging charges are shown separately"
+            "SalesIQ: conversations and follow-ups linked to each sales opportunity",
+            "InvoiceIQ & PurchaseIQ: share quotes, pro formas, invoices and purchase orders",
+            "ImportIQ: supplier messages, shipment follow-ups and reviewed documents",
+            "JobIQ: customer and technician messages, job documents and work-finished updates",
+            "AccountingIQ: customer statements and replies kept with the customer account",
+            "Connect each team member’s eligible business number, with a company number for supported document messages",
+            "Guided setup in Settings, saved history, team permissions, conversation handovers and safe disconnection"
           ],
           "tier_group": null,
           "tier_label": null
@@ -2426,9 +2442,9 @@
           "annual_discount_percent": 10,
           "limit": 1,
           "unit": "organisation",
-          "description": "No VAT added. Asset register, annual depreciation, verification, disposals and accounting reports.",
+          "description": "Asset register, annual depreciation, verification, disposals and accounting reports.",
           "value_points": [
-            "R590 per company per month; no VAT added",
+            "R590 per company per month",
             "Automatically register eligible purchases without recording their cost twice",
             "Manage annual depreciation, locations, verification and asset history in one place"
           ],
@@ -2444,11 +2460,15 @@
           "annual_discount_percent": 10,
           "limit": 1,
           "unit": "workspace",
-          "description": "Send approved invoice and quote updates from FlowIQ. Guided setup supports a new dedicated number. Ask us before buying if your number is already used in WhatsApp. PDF attachments use the manual WhatsApp option. Meta messaging charges are billed separately.",
+          "description": "Keep sales conversations, documents, supplier follow-ups, job updates and customer statements together in FlowIQ. One paid add-on for the modules in your plan, with guided number setup in Settings. Meta messaging charges are billed separately.",
           "value_points": [
-            "Tell customers their invoices, quotes and pro forma documents are ready",
-            "Connect a new business number with a guided setup in Settings",
-            "Your FlowIQ subscription and Meta messaging charges are shown separately"
+            "SalesIQ: conversations and follow-ups linked to each sales opportunity",
+            "InvoiceIQ & PurchaseIQ: share quotes, pro formas, invoices and purchase orders",
+            "ImportIQ: supplier messages, shipment follow-ups and reviewed documents",
+            "JobIQ: customer and technician messages, job documents and work-finished updates",
+            "AccountingIQ: customer statements and replies kept with the customer account",
+            "Connect each team member’s eligible business number, with a company number for supported document messages",
+            "Guided setup in Settings, saved history, team permissions, conversation handovers and safe disconnection"
           ],
           "tier_group": null,
           "tier_label": null
@@ -2847,9 +2867,9 @@
           "annual_discount_percent": 10,
           "limit": 1,
           "unit": "organisation",
-          "description": "No VAT added. Asset register, annual depreciation, verification, disposals and accounting reports.",
+          "description": "Asset register, annual depreciation, verification, disposals and accounting reports.",
           "value_points": [
-            "R590 per company per month; no VAT added",
+            "R590 per company per month",
             "Automatically register eligible purchases without recording their cost twice",
             "Manage annual depreciation, locations, verification and asset history in one place"
           ],
@@ -2865,11 +2885,15 @@
           "annual_discount_percent": 10,
           "limit": 1,
           "unit": "workspace",
-          "description": "Send approved invoice and quote updates from FlowIQ. Guided setup supports a new dedicated number. Ask us before buying if your number is already used in WhatsApp. PDF attachments use the manual WhatsApp option. Meta messaging charges are billed separately.",
+          "description": "Keep sales conversations, documents, supplier follow-ups, job updates and customer statements together in FlowIQ. One paid add-on for the modules in your plan, with guided number setup in Settings. Meta messaging charges are billed separately.",
           "value_points": [
-            "Tell customers their invoices, quotes and pro forma documents are ready",
-            "Connect a new business number with a guided setup in Settings",
-            "Your FlowIQ subscription and Meta messaging charges are shown separately"
+            "SalesIQ: conversations and follow-ups linked to each sales opportunity",
+            "InvoiceIQ & PurchaseIQ: share quotes, pro formas, invoices and purchase orders",
+            "ImportIQ: supplier messages, shipment follow-ups and reviewed documents",
+            "JobIQ: customer and technician messages, job documents and work-finished updates",
+            "AccountingIQ: customer statements and replies kept with the customer account",
+            "Connect each team member’s eligible business number, with a company number for supported document messages",
+            "Guided setup in Settings, saved history, team permissions, conversation handovers and safe disconnection"
           ],
           "tier_group": null,
           "tier_label": null
@@ -3219,9 +3243,9 @@
           "annual_discount_percent": 10,
           "limit": 1,
           "unit": "organisation",
-          "description": "No VAT added. Asset register, annual depreciation, verification, disposals and accounting reports.",
+          "description": "Asset register, annual depreciation, verification, disposals and accounting reports.",
           "value_points": [
-            "R590 per company per month; no VAT added",
+            "R590 per company per month",
             "Automatically register eligible purchases without recording their cost twice",
             "Manage annual depreciation, locations, verification and asset history in one place"
           ],
@@ -3237,11 +3261,15 @@
           "annual_discount_percent": 10,
           "limit": 1,
           "unit": "workspace",
-          "description": "Send approved invoice and quote updates from FlowIQ. Guided setup supports a new dedicated number. Ask us before buying if your number is already used in WhatsApp. PDF attachments use the manual WhatsApp option. Meta messaging charges are billed separately.",
+          "description": "Keep sales conversations, documents, supplier follow-ups, job updates and customer statements together in FlowIQ. One paid add-on for the modules in your plan, with guided number setup in Settings. Meta messaging charges are billed separately.",
           "value_points": [
-            "Tell customers their invoices, quotes and pro forma documents are ready",
-            "Connect a new business number with a guided setup in Settings",
-            "Your FlowIQ subscription and Meta messaging charges are shown separately"
+            "SalesIQ: conversations and follow-ups linked to each sales opportunity",
+            "InvoiceIQ & PurchaseIQ: share quotes, pro formas, invoices and purchase orders",
+            "ImportIQ: supplier messages, shipment follow-ups and reviewed documents",
+            "JobIQ: customer and technician messages, job documents and work-finished updates",
+            "AccountingIQ: customer statements and replies kept with the customer account",
+            "Connect each team member’s eligible business number, with a company number for supported document messages",
+            "Guided setup in Settings, saved history, team permissions, conversation handovers and safe disconnection"
           ],
           "tier_group": null,
           "tier_label": null

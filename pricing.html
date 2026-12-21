@@ -310,12 +310,18 @@
     <section id="whatsapp-for-business" class="mx-auto max-w-7xl px-4 pb-8 sm:px-6 lg:px-8" aria-labelledby="whatsapp-for-business-title">
       <div class="flex flex-col gap-5 rounded-2xl border border-emerald-200 bg-emerald-50/70 p-6 md:flex-row md:items-center md:justify-between">
         <div class="max-w-2xl">
-          <h2 id="whatsapp-for-business-title" class="text-2xl font-black tracking-tight text-slate-900">WhatsApp for your business</h2>
+          <h2 id="whatsapp-for-business-title" class="text-2xl font-black tracking-tight text-slate-900">One paid WhatsApp add-on. Connected to your work.</h2>
           <p class="mt-2 text-sm leading-6 text-slate-700">
-            Add WhatsApp messaging to your FlowIQ subscription, then follow the setup in Settings to connect a new business number. Let customers know their invoices, quotes and pro forma documents are ready.
+            Bring customer and supplier communication into the FlowIQ modules your team uses. Keep each conversation beside the sales opportunity, shipment, job or customer account it belongs to.
           </p>
           <p class="mt-2 text-sm leading-6 text-slate-700">
-            Already use your number in WhatsApp or with another service? Ask us to check its setup before you buy. PDF attachments use the manual WhatsApp option. Meta messaging charges are billed separately.
+            Use WhatsApp for SalesIQ conversations, InvoiceIQ and PurchaseIQ documents, ImportIQ supplier follow-ups, JobIQ customer and technician updates, and AccountingIQ statements and replies. Your usual FlowIQ module subscriptions still apply.
+          </p>
+          <p class="mt-2 text-sm leading-6 text-slate-700">
+            Follow the guided setup in Settings to connect an eligible business number for each team member. A company number can send supported documents. Saved history, team permissions, conversation handovers and safe disconnection keep your team in control.
+          </p>
+          <p class="mt-2 text-sm leading-6 text-slate-700">
+            Already use your number in WhatsApp or with another service? Ask us to check its setup before you buy. Meta messaging charges are billed separately.
           </p>
         </div>
         <a href="/book-demo?source=whatsapp_addon&amp;plan=whatsapp"
@@ -540,7 +546,7 @@
     const MARKETING_USD_RATE = 18.5;
     const INDUSTRY_RECOMMENDATION_TOOLTIP = 'Based on common module combinations selected by similar businesses.';
     const addOnCategoryLabels = {
-      messaging_pack: 'Customer messages',
+      messaging_pack: 'Business communication',
       assetiq_addon: 'Asset management',
       payfast_collections: 'Client collections',
       agentsiq_usage_pack: 'AI',
@@ -680,8 +686,8 @@
     }
 
     const addOnFallbackCopy = {
-      messaging_pack: { name: 'WhatsApp messaging', value_points: ['Guided setup for a new business number in Settings', 'Send approved invoice, quote and pro forma updates from FlowIQ', 'Meta messaging charges are billed separately'] },
-      assetiq_addon: { name: 'Asset Management', value_points: ['Automatic registration from eligible PurchaseIQ bills', 'Annual depreciation, asset verification and retained history', 'R590 per company per month; no VAT added'] },
+      messaging_pack: { name: 'WhatsApp messaging', value_points: ['SalesIQ: conversations and follow-ups linked to each sales opportunity', 'InvoiceIQ & PurchaseIQ: share quotes, pro formas, invoices and purchase orders', 'ImportIQ: supplier messages, shipment follow-ups and reviewed documents', 'JobIQ: customer and technician messages, job documents and work-finished updates', 'AccountingIQ: customer statements and replies kept with the customer account', 'Connect each team member’s eligible business number, with a company number for supported document messages', 'Guided setup in Settings, saved history, team permissions, conversation handovers and safe disconnection'] },
+      assetiq_addon: { name: 'Asset Management', value_points: ['Automatic registration from eligible PurchaseIQ bills', 'Annual depreciation, asset verification and retained history', 'R590 per company per month'] },
       payfast_collections: {
         name: 'PayFast Collections',
         value_points: ['Client-approved recurring payments through your own PayFast merchant account', 'Paid invoices, processing fees and supported bank payouts reconciled in FlowIQ', 'Organisation VAT settings respected; PayFast processing fees are separate']
@@ -836,7 +842,7 @@
                 ${payrollCapacityNote ? `<div class="mt-1 text-xs font-black text-orange-700">${payrollCapacityNote}</div>` : ''}
                 <p class="mt-3 text-sm leading-6 text-slate-600">${addOn.description || ''}</p>
                 <ul class="mt-4 space-y-2">
-                  ${points.slice(0, 2).map((point) => `
+                  ${points.slice(0, addOnKey === 'messaging_pack' ? points.length : 2).map((point) => `
                     <li class="flex gap-2 text-xs font-semibold leading-5 text-slate-700">
                       <span class="mt-0.5 text-emerald-500">✓</span>
                       <span>${point}</span>
