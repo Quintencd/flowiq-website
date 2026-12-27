@@ -1,4 +1,4 @@
-export const moduleDemos = [
+const recordingDefinitions = [
   {
     id: 'dashboardiq',
     title: 'DashboardIQ Command View',
@@ -221,7 +221,13 @@ export const moduleDemos = [
   }
 ];
 
+// Keep replaced screen captures out of the public asset folders, including bulk runs.
+const retiredCaptures = new Set(['companiesiq', 'inventoryiq', 'invoiceiq', 'settings-admin']);
+export const moduleDemos = recordingDefinitions.filter(demo => !retiredCaptures.has(demo.id));
 export const blockedModuleDemos = [
+  ...recordingDefinitions.filter(demo => retiredCaptures.has(demo.id)).map(({ id, title }) => ({
+    id, title, reason: 'A worked example replaced this recording. Review any new footage privately before publishing.'
+  })),
   {
     id: 'cashiq',
     title: 'CashIQ Bank and Cash Visibility',

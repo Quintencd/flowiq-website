@@ -1,0 +1,20 @@
+# 27 December 2026 · Marketing content refresh
+
+Quinten approved a careful local content update after the public audit, with the existing appearance preserved. Owner is this website task. Base flowiq-website main 3045103 matched origin at start. Parent instructions d8126c244, app reference 10896d837. Source references include the June library, September executive overview and module availability audit, December pricing and add-on records and existing published customer pages.
+
+## Acceptance
+
+- Refresh public copy, customer evidence and links. Keep existing design, prices, forms, tracking boundaries and executive videos. Avoid activation promises. No app, data, backend or provider changes.
+- Replace selected empty or privacy-sensitive tours with clearly marked fictional examples. Reuse the chapter player and module generator. Limit changes inside the large templates to content, targeted links and example selection. No layout refactor.
+- Check source, module consistency, local desktop/mobile journeys, playback, invalid links, print and regression boundaries before a single scoped local commit. Temporary rendering uses local tools, streamed frames and small outputs within available space.
+- Quinten owns push and publication. Verify public assets, retired URLs, links and client caches after publication. For recovery revert individual content changes and retain safe examples, never restore unverified staff data. No conversion impact inferred without later measurements.
+
+## Local acceptance · 27 December, 15:33 UTC
+
+The initial read checked 106 sitemap responses and compared all 16 hosted library MP4s with the June files. Sampled frames and posters flagged email-shaped text in CompaniesIQ and Settings. Identity and publishing permission are unverified. InventoryIQ and InvoiceIQ showed sparse/empty states. Replaced those four recordings and posters, excluded them from bulk capture, and added AI Auto Capture. Five silent 24-second illustrative examples use fictional data with three 8-second chapters each. They are labelled separately from the 12 retained walkthroughs. This is not a complete privacy certification of retained footage. September YouTube films unchanged.
+
+Refreshed homepage FAQ, evidence and metadata, brochure and five module video links. Pricing-data and the catalogue support the add-on descriptions. No change to regional offers, purchases, form submission or entitlement. Reused the existing player and corrected caption obstruction and sidebar contrast, preserving the website theme. The print-only corrections prevent navigation overlays and split cards. Isolated generator output showed unrelated ordering drift on Asset Management and PayFast Collections. Only the five reviewed link changes were selected and compared byte for byte.
+
+- Mac Mini, local Chrome via repository Playwright and loopback serve on port 3397. 1440×960 and 390×844, 12 playback paths passed. Checked invalid demo parameter, 17 cards, direct video links, chapter seek, Escape/pause, sidebar contrast, responsive width, structured data and nine-page A4 output with printed links. No form submissions. Third-party analytics and embedded video playback excluded.
+- Node syntax checks on generator and recorder definitions, npm run validate:modules (33 pages), node --test on marketing-content-refresh, growth-readiness, weekly-growth-2026-09-14 and payfast-collections (16 passed, zero skips), full FFmpeg decode of all five examples and git diff --check passed. No standalone TypeScript or lint scripts in this static website package.
+- Pin the candidate by this record’s containing commit and tree. Quinten owns GitHub push and website publication. No website workflow files present locally, no hosted CI result claimed. DB and Edge not needed. Verify post-publication that the old posters and video URLs stop serving the old bytes, including the June version query and caches. Public removal does not erase Git history or previous copies. Check any remaining exposure with the site owner. Recheck the live CTA, print and chapter paths. Measure qualified leads after publication.

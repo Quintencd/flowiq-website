@@ -10,7 +10,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="FlowIQ" />
   <meta property="og:title" content="FlowIQ Self-Serve Demo Library" />
-  <meta property="og:description" content="A guided library of module walkthroughs that shows how FlowIQ replaces manual demos across sales, purchasing, imports, stock, finance and operations." />
+  <meta property="og:description" content="Watch guided product tours and worked examples covering document capture, inventory, sales and accounting." />
   <meta property="og:url" content="https://www.flowiq.info/walkthroughs/" />
   <meta property="og:image" content="https://www.flowiq.info/assets/images/demo-library-posters/dashboardiq-real-clickthrough-v1.jpg" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
@@ -50,9 +50,15 @@
     .walkthrough-cta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;align-items:center;margin-top:1.25rem;border-radius:1.1rem;background:#0f172a;color:#fff;padding:1.2rem 1.35rem;box-shadow:0 24px 70px rgba(15,23,42,.18)}.walkthrough-cta h2{font-size:clamp(1.45rem,2.5vw,2.35rem);line-height:1.04;font-weight:900}.walkthrough-cta p{margin-top:.35rem;color:#cbd5e1;font-weight:700}
     @media(max-width:1080px){.walkthrough-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.demo-modal__body{grid-template-columns:1fr}.demo-side{max-height:18rem;border-left:0;border-top:1px solid rgba(255,255,255,.1)}}
     @media(max-width:760px){.walkthrough-shell{width:min(100% - 1rem,1380px);padding-top:6.5rem}.walkthrough-hero,.walkthrough-cta{grid-template-columns:1fr}.walkthrough-grid,.walkthrough-stats{grid-template-columns:1fr}.walkthrough-hero h1{font-size:clamp(2.3rem,10vw,3.25rem)}.demo-caption{position:static;margin-top:.65rem}.demo-video-frame{overflow:visible}.demo-modal{padding:.4rem}.demo-modal__panel{max-height:calc(100vh - .8rem)}}
+    body.premium-light-page .demo-modal .demo-side :is(h3, p, li) { color: #e2e8f0 !important; }
+    .demo-caption { pointer-events: none; }
+    .demo-video-stage .demo-video-frame { aspect-ratio: auto; }
+    .demo-video-frame video { aspect-ratio: 16/9; height: auto; }
+    .demo-video-frame .demo-caption { position: static; margin: .5rem auto; }
+    .demo-modal__body { overflow: auto; }
   </style>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"CollectionPage","name":"FlowIQ Self-Serve Demo Library","url":"https://www.flowiq.info/walkthroughs/","description":"Guided FlowIQ product walkthroughs for prospects evaluating operations, accounting, stock, imports and reporting workflows."}
+  {"@context":"https://schema.org","@type":"CollectionPage","name":"FlowIQ Self-Serve Demo Library","url":"https://www.flowiq.info/walkthroughs/","description":"Guided FlowIQ product walkthroughs covering operations, accounting, stock, imports and reporting workflows."}
   </script>
   <script src="https://unpkg.com/lucide@latest" defer></script>
   <script src="/assets/smartlook.js"></script>
@@ -66,16 +72,16 @@
     <section class="walkthrough-hero story-reveal">
       <div>
         <span class="section-kicker">Self-serve demo library</span>
-        <h1 class="mt-4">Choose the FlowIQ workflow to inspect.</h1>
-        <p class="mt-4">Send prospects one premium link instead of manually clicking through every module. Each video is a real product walkthrough with selling captions and chapter navigation.</p>
+        <h1 class="mt-4">What would you like to see?</h1>
+        <p class="mt-4">Follow a supplier quote into purchasing, check stock across branches or trace an invoice balance. Choose a tour or a worked example and jump straight to the step you need.</p>
         <div class="mt-6 flex flex-col sm:flex-row gap-3">
           <a href="#module-demos" class="inline-flex items-center justify-center gap-2 bg-freight-orange hover:bg-freight-orange-dark text-white px-6 py-3 rounded-full font-bold shadow-lg shadow-orange-500/20">Browse demos <i data-lucide="arrow-down" class="w-5 h-5"></i></a>
           <a href="/book-demo.html" class="inline-flex items-center justify-center gap-2 glass-panel px-6 py-3 rounded-full font-bold text-slate-900">Book guided demo <i data-lucide="calendar" class="w-5 h-5 text-freight-orange"></i></a>
         </div>
       </div>
       <div class="walkthrough-stats" aria-label="Walkthrough library status">
-        <div class="walkthrough-stat"><strong>16</strong><span>ready tours</span></div>
-        <div class="walkthrough-stat"><strong>1080p</strong><span>browser only</span></div>
+        <div class="walkthrough-stat"><strong>17</strong><span>guided videos</span></div>
+        <div class="walkthrough-stat"><strong>5</strong><span>worked examples</span></div>
         <div class="walkthrough-stat"><strong>Guided</strong><span>captions and chapters</span></div>
       </div>
     </section>
@@ -100,8 +106,8 @@
 
     <section class="walkthrough-cta story-reveal">
       <div>
-        <h2>Use the videos before the sales meeting.</h2>
-        <p>Prospects can watch the modules they care about first, then your call can focus on fit, pricing and rollout instead of a long screen-share tour.</p>
+        <h2>Which modules fit your business?</h2>
+        <p>Compare plans and optional modules. Use the calculator to estimate the cost for your team before you book a demo.</p>
       </div>
       <a href="/pricing.html" class="inline-flex items-center justify-center gap-2 bg-freight-orange hover:bg-freight-orange-dark text-white px-6 py-3 rounded-full font-bold">View Pricing <i data-lucide="arrow-right" class="w-5 h-5"></i></a>
     </section>
@@ -169,13 +175,14 @@
   <script>
     const demoAssetVersion = '20260608-guided-v1';
     const demos = [
+      {"id":"ai-auto-capture","title":"AI Auto Capture","group":"Automation","summary":"Turn a supplier quote into a draft purchase order.","asset":"ai-auto-capture-example-202612","duration":"0:24","example":true,"chapters":["Upload the quote","Match the product","Review the draft"],"benefits":["Reduce retyping.","Catch mismatches before creating a draft.","Keep purchasing decisions with your team."],"callouts":[{"at":0,"title":"Upload the quote","body":"Check the original document beside the extracted details."},{"at":8,"title":"Match the product","body":"Choose the right stock item when a match needs review."},{"at":16,"title":"Review the draft","body":"Review the details before creating a draft. Uploading alone posts nothing."}]},
       {id:'dashboardiq',title:'DashboardIQ Command View',group:'Executive',duration:'1:03',asset:'dashboardiq-real-clickthrough-v1',summary:'A founder and manager view of live current-year performance, exception cards and financial-year progress.',chapters:['Live KPI command view','Current-year filters','Performance drill-down'],benefits:['See the whole business without waiting for reports.','Spot stock, sales, import and finance exceptions quickly.','Use current-year progress as the daily management rhythm.'],callouts:[{at:0,title:'Command KPIs',body:'Live cards surface the metrics that need attention today.',x:6,y:14,w:88,h:18},{at:24,title:'Period controls',body:'Managers filter by date and warehouse without rebuilding spreadsheets.',x:5,y:34,w:42,h:24},{at:48,title:'Current-year performance',body:'Financial-year progress gives the leadership team a practical operating view.',x:48,y:48,w:45,h:32}]},
-      {id:'companiesiq',title:'CompaniesIQ Customers and Suppliers',group:'Core Records',duration:'1:14',asset:'companiesiq-real-clickthrough-v1',summary:'The shared customer and supplier master file behind sales, purchasing, invoices and reports.',chapters:['Search trading partners','Open a company record','Review tabs and history'],benefits:['One record for customer and supplier context.','Contacts, documents and transactions stay together.','Teams stop asking each other for the latest company detail.'],callouts:[{at:0,title:'Single source of truth',body:'Customers and suppliers are managed from one searchable register.',x:5,y:22,w:90,h:26},{at:28,title:'Open the record',body:'The walkthrough drills into a company so prospects see what sits behind the list.',x:6,y:48,w:24,h:32},{at:56,title:'Relationship tabs',body:'Tabs expose activity, documents and transactions without another handoff.',x:9,y:16,w:82,h:14}]},
+      {"id":"companiesiq","title":"CompaniesIQ","group":"Core Records","summary":"Follow one customer from contact details to invoice history.","asset":"companiesiq-example-202612","duration":"0:24","example":true,"chapters":["Find a customer","Check the details","Trace a sale"],"benefits":["Avoid duplicate customer accounts.","Confirm delivery details.","Answer questions about past sales."],"callouts":[{"at":0,"title":"Find a customer","body":"Search for the existing account before adding another record."},{"at":8,"title":"Check the details","body":"Confirm who placed the order and where it needs to go."},{"at":16,"title":"Trace a sale","body":"Use the account history to find the document behind a query."}]},
       {id:'salesiq',title:'SalesIQ Pipeline and Orders',group:'Sales',duration:'0:54',asset:'salesiq-real-clickthrough-v1',summary:'Sales work connects quotes, orders, customers, stock and margin from the same operating system.',chapters:['Sales workspace','Open order context','Margin and customer link'],benefits:['Move from enquiry to order without scattered follow-ups.','Keep sales records connected to stock and billing.','Show commercial context before margin is lost.']},
-      {id:'invoiceiq',title:'InvoiceIQ Billing Control',group:'Sales',duration:'0:54',asset:'invoiceiq-real-clickthrough-v1',summary:'Billing becomes a controlled operational workflow with tax, payment and customer context visible.',chapters:['Billing list','Open invoice detail','Finance readiness'],benefits:['Shorten the gap between completed work and invoicing.','Keep tax and payment status easier to inspect.','Connect billing to reports and accounting.']},
+      {"id":"invoiceiq","title":"InvoiceIQ","group":"Sales","summary":"Follow a sale from quote to outstanding balance.","asset":"invoiceiq-example-202612","duration":"0:24","example":true,"chapters":["Check the quote","Review the invoice","Check the balance"],"benefits":["Keep the quote and invoice consistent.","Trace the sale to a customer.","Follow up on the unpaid amount."],"callouts":[{"at":0,"title":"Check the quote","body":"Check the customer and agreed amount before invoicing."},{"at":8,"title":"Review the invoice","body":"Match the invoice to the accepted quote and check the total."},{"at":16,"title":"Check the balance","body":"Check the remaining amount before following up with the customer."}]},
       {id:'purchaseiq',title:'PurchaseIQ Procurement Control',group:'Purchasing',duration:'0:54',asset:'purchaseiq-real-clickthrough-v1',summary:'Purchase orders, supplier documents and inbound stock context are managed in one buying flow.',chapters:['Purchase order control','Open supplier document','Inbound stock context'],benefits:['Know what is ordered, expected and outstanding.','Connect supplier commitments to imports and stock.','Reduce purchasing blind spots before stock arrives.']},
-      {id:'importiq',title:'ImportIQ Landed Cost Workflow',group:'Imports',duration:'1:02',asset:'importiq-real-clickthrough-v1',summary:'Shipment, freight, duty, FX and receiving context stay connected to landed cost and stock value.',chapters:['Shipment list','Landed-cost inputs','Receiving and closure'],benefits:['Protect margin before freight or duty surprises arrive.','Track imports from supplier order to received stock.','Push landed cost into inventory and finance context.'],callouts:[{at:0,title:'Shipment control',body:'Prospects see all active imports and where each shipment stands.',x:5,y:20,w:90,h:24},{at:24,title:'Cost capture',body:'Freight, duty, taxes and FX are kept with the shipment.',x:52,y:24,w:40,h:42},{at:48,title:'Receive to stock',body:'The same workflow updates stock value and availability.',x:8,y:52,w:84,h:30}]},
-      {id:'inventoryiq',title:'InventoryIQ Stock Control',group:'Stock',duration:'0:54',asset:'inventoryiq-real-clickthrough-v1',summary:'Live SKU, warehouse, valuation and movement visibility for stock teams and managers.',chapters:['Stock list','Open SKU detail','Warehouse availability'],benefits:['Understand availability before promising stock.','Inspect stock value and movement context.','Support better buying and selling decisions.']},
+      {id:'importiq',title:'ImportIQ Landed Cost Workflow',group:'Imports',duration:'1:02',asset:'importiq-real-clickthrough-v1',summary:'Shipment, freight, duty, FX and receiving context stay connected to landed cost and stock value.',chapters:['Shipment list','Landed-cost inputs','Receiving and closure'],benefits:['Protect margin before freight or duty surprises arrive.','Track imports from supplier order to received stock.','Push landed cost into inventory and finance context.'],callouts:[{at:0,title:'Shipment control',body:'See all active imports and where each shipment stands.',x:5,y:20,w:90,h:24},{at:24,title:'Cost capture',body:'Freight, duty, taxes and FX are kept with the shipment.',x:52,y:24,w:40,h:42},{at:48,title:'Receive to stock',body:'The same workflow updates stock value and availability.',x:8,y:52,w:84,h:30}]},
+      {"id":"inventoryiq","title":"InventoryIQ","group":"Stock","summary":"Check warehouse quantities before promising a delivery.","asset":"inventoryiq-example-202612","duration":"0:24","example":true,"chapters":["Find the item","Compare branches","Plan a transfer"],"benefits":["Check stock before you promise delivery.","Compare quantities by location.","Spot a shortfall before placing another order."],"callouts":[{"at":0,"title":"Find the item","body":"Look up the stock code and check the quantity across locations."},{"at":8,"title":"Compare branches","body":"A customer needs ten pumps at West. The local branch is two short."},{"at":16,"title":"Plan a transfer","body":"Check commitments and arrange a transfer before confirming the sale."}]},
       {id:'forecastiq',title:'ForecastIQ Planning View',group:'Planning',duration:'0:58',asset:'forecastiq-real-clickthrough-v1',summary:'Demand, dead stock, replenishment pressure and supplier trends turn stock planning into a practical workflow.',chapters:['Planning overview','SKU dashboard','Supplier trends'],benefits:['Identify fast movers and stockout risk earlier.','Move cash away from stale stock.','Give buyers a stronger replenishment plan.']},
       {id:'priceiq',title:'PriceIQ Margin Control',group:'Margin',duration:'0:54',asset:'priceiq-real-clickthrough-v1',summary:'Pricing decisions stay connected to costs, customers and commercial rules so margin is protected.',chapters:['Pricing workspace','Open price context','Margin protection'],benefits:['React when freight or supplier costs change.','Manage commercial rules in one controlled space.','Protect margin before quotes go out.']},
       {id:'accountingiq',title:'AccountingIQ Finance Workspace',group:'Finance',duration:'0:54',asset:'accountingiq-real-clickthrough-v1',summary:'Finance users see accounting, VAT, journals, receivables and payables with operational source context.',chapters:['Finance workspace','Review controls','Connected close'],benefits:['Reduce month-end chasing.','Keep source context attached to finance work.','Connect accounting to sales, purchasing and imports.']},
@@ -183,10 +190,10 @@
       {id:'payrolliq',title:'PayrollIQ People and Payroll',group:'People',duration:'0:54',asset:'payrolliq-real-clickthrough-v1',summary:'Payroll and people records connect to commissions, finance and audit-ready operational context.',chapters:['People records','Payroll workflow','Finance connection'],benefits:['Make payroll easier to review.','Connect people costs to the wider system.','Support cleaner HR, payroll and accounting handoff.']},
       {id:'taskiq-workiq-timeiq',title:'TaskIQ, WorkIQ and TimeIQ Control',group:'Work Control',duration:'0:54',asset:'taskiq-workiq-timeiq-real-clickthrough-v1',summary:'Tasks, work ownership, dates and time context reduce manual chasing and management noise.',chapters:['Open work','Ownership and dates','Time and performance'],benefits:['Show accountability without another meeting.','Track bottlenecks and follow-ups in one place.','Connect work execution to operational outcomes.']},
       {id:'operationsiq',title:'ProjectsIQ and Delivery Operations',group:'Operations',duration:'0:54',asset:'operationsiq-real-clickthrough-v1',summary:'Project and delivery execution sits beside sales, purchasing, stock and finance rather than outside the system.',chapters:['Execution workspace','Project context','Delivery control'],benefits:['Control operational execution beyond finance.','Keep field activity connected to commercial outcomes.','Use evidence and status to reduce follow-up gaps.']},
-      {id:'specialist-flows',title:'EcomIQ, ExportIQ and WarrantyIQ',group:'Specialist',duration:'0:54',asset:'specialist-flows-real-clickthrough-v1',summary:'Specialist workflows show how FlowIQ expands into ecommerce, exports and after-sale support.',chapters:['Specialist workflows','Channel control','After-sale handling'],benefits:['Show prospects the platform can grow with them.','Connect specialist work to core records.','Keep channel and after-sale context inside FlowIQ.']},
-      {id:'settings-admin',title:'Settings and Admin Controls',group:'Admin',duration:'0:58',asset:'settings-admin-real-clickthrough-v1',summary:'Admin controls, user permissions and module settings show that rollout governance is built in.',chapters:['Admin readiness','Permissions and modules','Governance guardrails'],benefits:['Set up teams and modules centrally.','Give admins confidence before rollout.','Keep governance visible as the business scales.']}
+      {id:'specialist-flows',title:'EcomIQ, ExportIQ and WarrantyIQ',group:'Specialist',duration:'0:54',asset:'specialist-flows-real-clickthrough-v1',summary:'Specialist workflows show how FlowIQ expands into ecommerce, exports and after-sale support.',chapters:['Specialist workflows','Channel control','After-sale handling'],benefits:['Explore additional workflows as your business grows.','Connect specialist work to core records.','Keep channel and after-sale context inside FlowIQ.']},
+      {"id":"settings-admin","title":"Settings","group":"Admin","summary":"Plan access for a new team member without sharing a login.","asset":"settings-admin-example-202612","duration":"0:24","example":true,"chapters":["Identify the role","Review access","Verify the setup"],"benefits":["Plan individual accounts.","Keep unrelated records private.","Review access with the team lead."],"callouts":[{"at":0,"title":"Identify the role","body":"Start with the work the team member needs to carry out."},{"at":8,"title":"Review access","body":"Check the selected role against the responsibilities of the job."},{"at":16,"title":"Verify the setup","body":"Ask the team member to check their workspace with their own login."}]},
     ];
-    const fallbackCallouts = [{at:0,title:'Module workspace',body:'Start with the live list or dashboard so prospects understand the daily operating view.',x:5,y:20,w:90,h:24},{at:20,title:'Open the detail',body:'The walkthrough drills into records instead of only showing a static landing screen.',x:6,y:44,w:26,h:34},{at:40,title:'Connected context',body:'Tabs, filters and related data show how teams avoid disconnected spreadsheets.',x:42,y:50,w:52,h:30}];
+    const fallbackCallouts = [{at:0,title:'Module workspace',body:'Start with the list or dashboard to see what needs attention.',x:5,y:20,w:90,h:24},{at:20,title:'Open the detail',body:'The walkthrough drills into records instead of only showing a static landing screen.',x:6,y:44,w:26,h:34},{at:40,title:'Connected context',body:'Tabs, filters and related data show how teams avoid disconnected spreadsheets.',x:42,y:50,w:52,h:30}];
     const groups = ['All', ...Array.from(new Set(demos.map((demo) => demo.group)))];
     const grid = document.querySelector('[data-demo-grid]');
     const filters = document.querySelector('.filter-row');
@@ -221,7 +228,7 @@
             <span class="demo-card__play" aria-hidden="true"><i data-lucide="play" class="w-5 h-5"></i></span>
           </div>
           <div class="demo-card__body">
-            <div class="demo-card__meta">Guided walkthrough</div>
+            <div class="demo-card__meta">${demo.example ? 'Worked example' : 'Guided walkthrough'}</div>
             <h2>${demo.title}</h2>
             <p>${demo.summary}</p>
             <div class="demo-card__chapters">${demo.chapters.map((chapter) => `<span>${chapter}</span>`).join('')}</div>
@@ -236,7 +243,7 @@
       activeDemo = demos.find((demo) => demo.id === id);
       if (!activeDemo) return;
       title.textContent = activeDemo.title;
-      subtitle.textContent = `${activeDemo.group} walkthrough - ${activeDemo.duration}`;
+      subtitle.textContent = `${activeDemo.group} ${activeDemo.example ? 'worked example' : 'walkthrough'} - ${activeDemo.duration}`;
       summary.textContent = activeDemo.summary;
       benefits.innerHTML = activeDemo.benefits.map((item) => `<li>${item}</li>`).join('');
       chapters.innerHTML = activeDemo.chapters.map((chapter, index) => `<button type="button" class="chapter-button" data-chapter="${index}"><span>${chapter}</span><span>${formatTime(chapterStart(index))}</span></button>`).join('');
@@ -321,6 +328,8 @@
     video.addEventListener('loadedmetadata', updateOverlay);
     renderFilters();
     renderGrid();
+    const requestedDemo = new URLSearchParams(location.search).get('demo');
+    if (requestedDemo && demos.some(demo => demo.id === requestedDemo)) openDemo(requestedDemo);
   </script>
 </body>
 

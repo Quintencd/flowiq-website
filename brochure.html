@@ -1195,7 +1195,7 @@
             display: none;
         }
 
-        @media (max-width: 900px) {
+        @media screen and (max-width: 900px) {
             body {
                 overflow-x: hidden;
             }
@@ -1272,6 +1272,28 @@
             }
         }
 
+        @page { size: A4; margin: 0; }
+        @media print {
+            body.marketing-shell .page .gradient-text {
+                background: none !important;
+                color: #fb923c !important;
+                -webkit-text-fill-color: currentColor;
+            }
+            body.marketing-shell { background: #111827 !important; padding: 0 !important; margin: 0 !important; print-color-adjust: exact; }
+            body > :not(.page) { display: none !important; }
+            .page { margin: 0; width: 100%; min-height: 296mm; break-after: page; }
+            .page.back-page { break-after: auto; }
+            .page * { animation: none !important; }
+            .content-page, .page.back-page { zoom: .74; min-height: 400mm; padding: 32px; }
+            .content-page .watermark { display: none; }
+            .content-page .dashboard-preview { break-before: page; }
+            .content-page .solution-hero { padding: 18px; margin: 16px 0 !important; }
+            .content-page .benefit-icon { width: 42px; height: 42px; margin-bottom: 10px; }
+            .content-page .benefits-grid { gap: 16px; }
+            .content-page .module-card, .content-page .benefit-card,
+            .content-page .feature-highlight, .content-page .page-header { padding: 18px; }
+        }
+
         /* Watermark */
         .watermark {
             position: absolute;
@@ -1331,21 +1353,21 @@
 
         <div class="cover-stats">
             <div class="stat-card">
-                <div class="stat-value" data-count="20">0%</div>
-                <div class="stat-label">Lower Landed Costs</div>
+                <div class="stat-value">14</div>
+                <div class="stat-label">Days to try FlowIQ</div>
             </div>
             <div class="stat-card">
-                <div class="stat-value" data-count="24">0hrs</div>
-                <div class="stat-label">Go Live Time</div>
+                <div class="stat-value">30+</div>
+                <div class="stat-label">Modules and add-ons</div>
             </div>
             <div class="stat-card">
-                <div class="stat-value" data-count="100">0%</div>
-                <div class="stat-label">Visibility</div>
+                <div class="stat-value">1</div>
+                <div class="stat-label">Connected platform</div>
             </div>
         </div>
 
         <div class="cover-footer">
-            © 2024 FlowIQ | www.flowiq.info | support@flowiq.info
+            © 2026 FlowIQ | www.flowiq.info | support@flowiq.info
         </div>
     </div>
 
@@ -1484,9 +1506,8 @@
                 <div class="benefit-icon">
                     <span class="checkmark">✓</span>
                 </div>
-                <h4>Automated Xero Sync</h4>
-                <p>Invoices, payments, and accounting entries flow seamlessly between FlowIQ and Xero. Zero manual data
-                    entry, zero reconciliation headaches.</p>
+                <h4>BankingIQ</h4>
+                <p>Match a bank entry to an invoice and review the balance before following up with your customer.</p>
             </div>
 
             <div class="benefit-card">
@@ -1502,9 +1523,8 @@
                 <div class="benefit-icon">
                     <span class="checkmark">✓</span>
                 </div>
-                <h4>AI-Powered Forecasting</h4>
-                <p>Let machine learning analyze your sales patterns and predict future demand. Optimize stock levels,
-                    prevent stockouts, and reduce carrying costs.</p>
+                <h4>Demand forecasting</h4>
+                <p>Use sales history, current stock and supplier lead times to decide what to order next.</p>
             </div>
 
             <div class="benefit-card">
@@ -1512,7 +1532,7 @@
                     <span class="checkmark">✓</span>
                 </div>
                 <h4>Multi-Branch Inventory Control</h4>
-                <p>Manage stock across unlimited locations with real-time visibility, transfers, adjustments, and
+                <p>Manage stock across your locations with real-time visibility, transfers, adjustments, and
                     automated reorder alerts.</p>
             </div>
 
@@ -1529,9 +1549,8 @@
                 <div class="benefit-icon">
                     <span class="checkmark">✓</span>
                 </div>
-                <h4>Live in 24 Hours</h4>
-                <p>Self-service setup means you're operational in under a day. No IT team required, no consultant fees,
-                    no lengthy implementation projects.</p>
+                <h4>AI Auto Capture</h4>
+                <p>Upload a supplier document, check product matches and create a draft purchase order after review. Available as an add-on.</p>
             </div>
         </div>
 
@@ -1541,8 +1560,8 @@
     <!-- PAGE 4: CORE MODULES (Part 1) -->
     <div class="page content-page">
         <div class="page-header">
-            <h2>Complete Module Suite</h2>
-            <p>Every module works together seamlessly to give you total control over your business operations.</p>
+            <h2>Explore the modules</h2>
+            <p>Choose a plan for your team and add specialist modules as you need them. Availability varies by plan and region.</p>
         </div>
 
         <div class="modules-grid">
@@ -1581,7 +1600,7 @@
                     <div class="module-icon">📦</div>
                     <h3>InventoryIQ</h3>
                 </div>
-                <p>Complete stock control across unlimited locations with FIFO costing.</p>
+                <p>Complete stock control across your locations with FIFO costing.</p>
                 <ul class="module-features">
                     <li>Multi-branch inventory tracking</li>
                     <li>Automatic FIFO cost layers</li>
@@ -1611,13 +1630,13 @@
                     <div class="module-icon">🧾</div>
                     <h3>InvoiceIQ</h3>
                 </div>
-                <p>End-to-end sales documentation with automatic Xero sync.</p>
+                <p>Follow a quote through to an invoice and payment.</p>
                 <ul class="module-features">
                     <li>Quotes, proformas, and invoices</li>
                     <li>Credit notes and returns</li>
                     <li>Payment tracking and allocation</li>
                     <li>Real-time margin calculation</li>
-                    <li>Instant Xero synchronization</li>
+                    <li>Outstanding customer balances</li>
                 </ul>
             </div>
 
@@ -1672,21 +1691,13 @@
                     <div class="module-icon" style="width: 60px; height: 60px; font-size: 28px;">🤖</div>
                     <h3 style="color: #f97316; font-size: 24px;">ForecastIQ</h3>
                 </div>
-                <p style="font-size: 15px; font-weight: 600; color: #fed7aa;">Our revolutionary AI forecasting engine -
-                    the most powerful demand prediction system for import/distribution businesses.</p>
+                <p style="font-size: 15px; font-weight: 600; color: #fed7aa;">See which items need replenishment and where stock is moving slowly.</p>
                 <ul class="module-features" style="margin-top: 20px;">
-                    <li style="font-size: 14px; font-weight: 500;"><strong>Deep Learning AI:</strong> Advanced neural
-                        networks analyze your sales patterns</li>
-                    <li style="font-size: 14px; font-weight: 500;"><strong>Seasonal Intelligence:</strong> Automatically
-                        detects and predicts seasonal trends</li>
-                    <li style="font-size: 14px; font-weight: 500;"><strong>Multi-Factor Analysis:</strong> Considers
-                        supplier lead times, container planning & cash flow</li>
-                    <li style="font-size: 14px; font-weight: 500;"><strong>Smart Reorder Points:</strong> Dynamic
-                        recommendations based on real demand</li>
-                    <li style="font-size: 14px; font-weight: 500;"><strong>Stock Optimization:</strong> Reduce carrying
-                        costs by 32% while preventing stockouts</li>
-                    <li style="font-size: 14px; font-weight: 500;"><strong>What-If Scenarios:</strong> Test different
-                        purchasing strategies before committing</li>
+                    <li>Review historical sales by item</li>
+                    <li>Compare stock across warehouses</li>
+                    <li>Spot slow-moving products</li>
+                    <li>Check supplier lead times</li>
+                    <li>Plan the next purchase order</li>
                 </ul>
             </div>
 
@@ -1754,7 +1765,7 @@
         <!-- Dashboard Preview Section -->
         <div class="dashboard-preview">
             <h3>See FlowIQ in Action</h3>
-            <p>A brochure should still show the product. This is the operating view your team works from every day.</p>
+            <p>See sales, shipments and margins together on a sample dashboard.</p>
             <div class="app-frame-copy">
                 <div class="app-frame-note">
                     <span>Inside The App</span>
@@ -1763,8 +1774,8 @@
                 </div>
                 <div class="app-metric-stack">
                     <div class="app-metric">
-                        <strong>2-day</strong>
-                        <span>month-end instead of a week of reconciliations</span>
+                        <strong>Month-end</strong>
+                        <span>review open invoices and outstanding supplier balances</span>
                     </div>
                     <div class="app-metric">
                         <strong>Live</strong>
@@ -1774,7 +1785,7 @@
             </div>
             <div class="dashboard-screenshot">
                 <div class="screenshot-container">
-                    <img src="/assets/dashboard-preview.png"
+                    <img src="/assets/img/modules/thumb-dashboardiq-2048.webp"
                         alt="Flow IQ Dashboard - Complete business performance overview with KPIs, charts, and analytics"
                         class="dashboard-image" />
                     <div class="screenshot-overlay">
@@ -1798,12 +1809,11 @@
         </div>
 
         <div class="feature-highlight">
-            <h3>🔗 Seamless Integrations</h3>
+            <h3>🔗 Connected workflows</h3>
             <div class="features-list">
                 <div class="feature-item">
                     <div class="feature-item-icon">✓</div>
-                    <div class="feature-item-text"><strong>Xero Integration:</strong> Automatic two-way sync for
-                        invoices, bills, payments, and accounting</div>
+                    <div class="feature-item-text"><strong>AccountingIQ</strong> · Check invoices, bills and payments alongside the entries they create.</div>
                 </div>
                 <div class="feature-item">
                     <div class="feature-item-icon">✓</div>
@@ -1812,13 +1822,11 @@
                 </div>
                 <div class="feature-item">
                     <div class="feature-item-icon">✓</div>
-                    <div class="feature-item-text"><strong>API Access:</strong> Connect with your existing tools and
-                        build custom integrations</div>
+                    <div class="feature-item-text"><strong>WhatsApp add-on</strong> · Ask about number setup and supported workflows. Meta messaging fees are separate.</div>
                 </div>
                 <div class="feature-item">
                     <div class="feature-item-icon">✓</div>
-                    <div class="feature-item-text"><strong>Email Capture:</strong> Forward shipping docs and they're
-                        automatically filed</div>
+                    <div class="feature-item-text"><strong>SlipIQ</strong> · Review receipt lines and keep the original slip with the expense. Included with AI Auto Capture.</div>
                 </div>
             </div>
         </div>
@@ -1838,8 +1846,7 @@
             <div class="features-list">
                 <div class="feature-item">
                     <div class="feature-item-icon">✓</div>
-                    <div class="feature-item-text"><strong>Live in 24 Hours:</strong> Self-service setup, no IT team
-                        required, start seeing value immediately</div>
+                    <div class="feature-item-text"><strong>Start small</strong> · Try one workflow first, then plan your data import and team setup.</div>
                 </div>
                 <div class="feature-item">
                     <div class="feature-item-icon">✓</div>
@@ -1848,8 +1855,7 @@
                 </div>
                 <div class="feature-item">
                     <div class="feature-item-icon">✓</div>
-                    <div class="feature-item-text"><strong>Multi-Branch Support:</strong> Unlimited locations, unified
-                        view of entire operation</div>
+                    <div class="feature-item-text"><strong>Multi-branch stock</strong> · Compare quantities before moving goods between locations.</div>
                 </div>
                 <div class="feature-item">
                     <div class="feature-item-icon">✓</div>
@@ -1879,8 +1885,7 @@
                 </div>
                 <div class="feature-item">
                     <div class="feature-item-icon">✓</div>
-                    <div class="feature-item-text"><strong>2-Day Month End:</strong> Reduce closing time from 8+ days to
-                        just 2 days</div>
+                    <div class="feature-item-text"><strong>Month-end review</strong> · Trace outstanding items back to the source documents.</div>
                 </div>
             </div>
         </div>
@@ -1905,8 +1910,7 @@
                 </div>
                 <div class="feature-item">
                     <div class="feature-item-icon">✓</div>
-                    <div class="feature-item-text"><strong>Export Everything:</strong> Download any data to Excel for
-                        additional analysis</div>
+                    <div class="feature-item-text"><strong>Reporting</strong> · Export supported reports for further analysis.</div>
                 </div>
             </div>
         </div>
@@ -1915,14 +1919,14 @@
             <div class="benefit-icon">
                 <span class="checkmark">✓</span>
             </div>
-            <h4>Security & Compliance You Can Trust</h4>
-            <p style="margin-bottom: 15px;">Your data is protected with enterprise-grade security:</p>
+            <h4>What to check before you start</h4>
+            <p style="margin-bottom: 15px;">Bring these questions to your demo.</p>
             <ul class="module-features">
-                <li><strong>Bank-Level Encryption:</strong> 256-bit encryption at rest and in transit</li>
-                <li><strong>GDPR Compliant:</strong> Full data protection compliance for international operations</li>
-                <li><strong>Daily Backups:</strong> Automated redundancy and disaster recovery</li>
-                <li><strong>Data Ownership:</strong> You own your data 100% – export anytime</li>
-                <li><strong>SOC 2 Certified:</strong> Independently audited security and availability controls</li>
+                <li>Which roles need access to orders, payments and payroll?</li>
+                <li>How many people, warehouses and stock items will you manage?</li>
+                <li>Can we use our own merchant account for PayFast Collections, and which fees apply?</li>
+                <li>Which modules and document volumes are included in your plan?</li>
+                <li>Can we link eligible supplier bills to our register with the Asset Management add-on?</li>
             </ul>
         </div>
 
@@ -1932,8 +1936,8 @@
     <!-- PAGE 7: TESTIMONIALS & RESULTS -->
     <div class="page content-page">
         <div class="page-header">
-            <h2>Real Results from Real Businesses</h2>
-            <p>See how companies like yours are transforming operations and boosting profitability with FlowIQ.</p>
+            <h2>What customers report</h2>
+            <p>These examples reflect each customer’s experience. Your results will depend on your processes and setup.</p>
         </div>
 
         <div class="benefit-card case-study"
@@ -1941,11 +1945,9 @@
             <div class="benefit-icon" style="background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);">
                 <span style="color: white; font-size: 28px;">💰</span>
             </div>
-            <h4 style="color: #bbf7d0;">32% Reduction in Carrying Costs</h4>
-            <p style="color: #dcfce7; font-size: 16px; margin-bottom: 15px;"><em>"ForecastIQ's AI reduced our wine
-                    inventory carrying costs by 32% while eliminating stockouts during peak season. The supplier price
-                    creep alerts saved us R270,000 in the first quarter alone."</em></p>
-            <p style="color: #86efac; font-weight: 600;">— Rachel Thompson, Operations Director at NZ Wine Importers</p>
+            <h4 style="color: #bbf7d0;">Three systems replaced</h4>
+            <p style="color: #dcfce7; font-size: 16px; margin-bottom: 15px;">Biomek brought purchasing, inventory and finance together, replacing three systems and the spreadsheets used between them.</p>
+            <p style="color: #86efac; font-weight: 600;"><a style="color:inherit;text-decoration:underline" href="/customers/biomek-case-study">Read the Biomek case study</a></p>
         </div>
 
         <div class="benefit-card case-study"
@@ -1953,11 +1955,9 @@
             <div class="benefit-icon" style="background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);">
                 <span style="color: white; font-size: 28px;">📈</span>
             </div>
-            <h4 style="color: #bfdbfe;">18% Margin Improvement</h4>
-            <p style="color: #dbeafe; font-size: 16px; margin-bottom: 15px;"><em>"ImportIQ's landed cost calculator
-                    transformed our pricing accuracy. We've improved gross margins by 18% and delivery reliability
-                    increased to 99.2%. The Xero integration is absolutely flawless."</em></p>
-            <p style="color: #93c5fd; font-weight: 600;">— David Kumar, CEO at Pacific Medical Supplies</p>
+            <h4 style="color: #bfdbfe;">Less work at month-end</h4>
+            <p style="color: #dbeafe; font-size: 16px; margin-bottom: 15px;">Biomek reports saving around three days at month-end on client rebates and settlements.</p>
+            <p style="color: #93c5fd; font-weight: 600;"><a style="color:inherit;text-decoration:underline" href="/customers/biomek-case-study">Read the Biomek case study</a></p>
         </div>
 
         <div class="benefit-card case-study"
@@ -1965,31 +1965,25 @@
             <div class="benefit-icon" style="background: linear-gradient(135deg, #a855f7 0%, #9333ea 100%);">
                 <span style="color: white; font-size: 28px;">⚡</span>
             </div>
-            <h4 style="color: #e9d5ff;">4x Faster Month-End Close</h4>
-            <p style="color: #f3e8ff; font-size: 16px; margin-bottom: 15px;"><em>"FlowIQ replaced our patchwork of 6
-                    different systems. We're saving significant amounts in annual software costs and our accountant says
-                    month-end closing dropped from 8 days to just 2 days."</em></p>
-            <p style="color: #d8b4fe; font-weight: 600;">— Amanda Foster, Finance Director at Industrial Equipment Ltd
-            </p>
+            <h4 style="color: #e9d5ff;">From client work to cash flow</h4>
+            <p style="color: #f3e8ff; font-size: 16px; margin-bottom: 15px;">The founder of C&amp;E Legal describes how the team now connects client relationships, work, finance and cash flow in FlowIQ.</p>
+            <p style="color: #d8b4fe; font-weight: 600;"><a style="color:inherit;text-decoration:underline" href="/customers/ce-legal-case-study">Read the C&amp;E Legal case study</a></p>
         </div>
 
         <div class="solution-hero" style="margin-top: 40px;">
-            <h3>Proven ROI Across Industries</h3>
+            <h3>Try one connected workflow</h3>
             <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 30px;">
                 <div style="text-align: center;">
-                    <div class="counter-stat" style="font-size: 48px; font-weight: 900; margin-bottom: 10px;"
-                        data-count="500">R0M+</div>
-                    <div style="font-size: 16px; opacity: 0.9;">Transaction Value Processed</div>
+                    <div class="counter-stat" style="font-size: 48px; font-weight: 900; margin-bottom: 10px;">01</div>
+                    <div style="font-size: 16px; opacity: 0.9;">Review a supplier quote</div>
                 </div>
                 <div style="text-align: center;">
-                    <div class="counter-stat" style="font-size: 48px; font-weight: 900; margin-bottom: 10px;"
-                        data-count="100">0K+</div>
-                    <div style="font-size: 16px; opacity: 0.9;">Shipments Tracked</div>
+                    <div class="counter-stat" style="font-size: 48px; font-weight: 900; margin-bottom: 10px;">02</div>
+                    <div style="font-size: 16px; opacity: 0.9;">Receive the stock</div>
                 </div>
                 <div style="text-align: center;">
-                    <div class="counter-stat" style="font-size: 48px; font-weight: 900; margin-bottom: 10px;"
-                        data-count="99.8">0%</div>
-                    <div style="font-size: 16px; opacity: 0.9;">System Uptime</div>
+                    <div class="counter-stat" style="font-size: 48px; font-weight: 900; margin-bottom: 10px;">03</div>
+                    <div style="font-size: 16px; opacity: 0.9;">Check the sales margin</div>
                 </div>
             </div>
         </div>
@@ -2005,36 +1999,34 @@
                 <span class="gradient-text">Complete Control?</span>
             </h2>
             <p>
-                Join hundreds of fast-growing businesses using FlowIQ to streamline operations,
-                boost margins, and scale without adding admin staff. Start your 14-day free trial today.
+                Start a 14-day free trial or book a demo to explore your workflow with the FlowIQ team.
             </p>
 
             <div class="cta-buttons">
                 <a href="https://www.flowiq.info/signup" target="_blank" class="btn btn-primary">Start Free Trial</a>
-                <a href="https://www.flowiq.info" target="_blank" class="btn btn-secondary">Book a Demo</a>
+                <a href="/book-demo" target="_blank" rel="noopener" class="btn btn-secondary">Book a Demo</a>
             </div>
 
             <div
                 style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; padding: 30px; backdrop-filter: blur(10px); margin-bottom: 40px;">
-                <h3 style="color: #f97316; font-size: 22px; margin-bottom: 20px; font-weight: 700;">What's Included in
-                    Your Free Trial:</h3>
+                <h3 style="color: #f97316; font-size: 22px; margin-bottom: 20px; font-weight: 700;">How the free trial works</h3>
                 <div
                     style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; color: #cbd5e1; font-size: 15px;">
                     <div style="display: flex; align-items: center; gap: 12px;">
                         <span style="color: #22c55e; font-size: 20px;">✓</span>
-                        <span>Full access to all modules</span>
+                        <span>14 days to explore FlowIQ</span>
                     </div>
                     <div style="display: flex; align-items: center; gap: 12px;">
                         <span style="color: #22c55e; font-size: 20px;">✓</span>
-                        <span>Unlimited users and branches</span>
+                        <span>No plan choice at signup</span>
                     </div>
                     <div style="display: flex; align-items: center; gap: 12px;">
                         <span style="color: #22c55e; font-size: 20px;">✓</span>
-                        <span>Xero integration included</span>
+                        <span>Choose add-ons in Billing</span>
                     </div>
                     <div style="display: flex; align-items: center; gap: 12px;">
                         <span style="color: #22c55e; font-size: 20px;">✓</span>
-                        <span>AI forecasting and analytics</span>
+                        <span>Review costs before checkout</span>
                     </div>
                     <div style="display: flex; align-items: center; gap: 12px;">
                         <span style="color: #22c55e; font-size: 20px;">✓</span>
@@ -2042,7 +2034,7 @@
                     </div>
                     <div style="display: flex; align-items: center; gap: 12px;">
                         <span style="color: #22c55e; font-size: 20px;">✓</span>
-                        <span>Cancel anytime, no questions</span>
+                        <span>No automatic charge</span>
                     </div>
                 </div>
             </div>
@@ -2077,7 +2069,7 @@
 
         <div
             style="margin-top: 60px; padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.1); text-align: center; color: #94a3b8; font-size: 13px;">
-            <p>© 2024 FlowIQ (Pty) Ltd. All rights reserved.</p>
+            <p>© 2026 FlowIQ (Pty) Ltd. All rights reserved.</p>
             <p style="margin-top: 10px;">Smarter Imports. Sharper Margins. Seamless Control.</p>
         </div>
     </div>

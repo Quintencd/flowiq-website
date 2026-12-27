@@ -1,5 +1,7 @@
 # FlowIQ marketing site (flowiq.info) — canonical source
 
+- [27 December · Marketing content refresh and checks](docs/Website/2026-12-27_content_refresh.md)
+
 - **WhatsApp paid module — source updated 21 December:** pricing cards and the overview describe SalesIQ, InvoiceIQ/PurchaseIQ, ImportIQ, JobIQ and AccountingIQ, plus team numbers, guided Settings setup, saved history and access/handovers. All seven feature points are visible. R250/month (USD19) and separate Meta charges are unchanged. This is prepared release source; final catalogue presentation, complete-batch checks, guarded backend rollout and Quinten publication remain pending. Customer Desk stays held. The owning app plan is `docs/Settings/2026-08-08_whatsapp_business_messaging_embedded_signup_ui.md` in the FlowIQ app repository.
 
 - **Asset Management — prepared 11 December:** [R590 paid module and client presentation](docs/Website/2026-12-11_asset_management.md). Pricing, estimator, module directory/detail page and mobile checks complete locally; matching app/backend release and Quinten publication remain required.

@@ -15,6 +15,7 @@ const escapeHtml = (value = '') => String(value)
   .replaceAll("'", '&#039;')
 
 const jsonScript = (value) => JSON.stringify(value).replaceAll('<', '\\u003c')
+const featuredTours = new Set(['companiesiq', 'inventoryiq', 'invoiceiq', 'ai-auto-capture', 'importiq'])
 const urlFor = (entry) => `/modules/${entry.slug}.html`
 
 function sharedHead({ title, description, canonical, image, schema }) {
@@ -276,7 +277,9 @@ ${sharedHead({
         <h1><span class="fiq-module-detail__name">${escapeHtml(entry.name)}</span><span class="fiq-module-detail__tagline">${escapeHtml(entry.tagline.replace(/\.$/, ''))}</span></h1>
         <p>${escapeHtml(entry.summary)}</p>
         <div class="fiq-module-hero-actions">
-          <a class="fiq-module-button fiq-module-button--primary" href="/book-demo" data-analytics-event="demo_request" data-analytics-label="${escapeHtml(entry.name)} detail demo">See ${escapeHtml(entry.name)} in action</a>
+          ${featuredTours.has(entry.slug)
+            ? `<a class="fiq-module-button fiq-module-button--primary" href="/walkthroughs/?demo=${entry.slug}#module-demos" data-analytics-event="module_view" data-analytics-label="${escapeHtml(entry.name)} video">Watch ${escapeHtml(entry.name)} ${entry.slug === 'importiq' ? 'tour' : 'example'}</a>`
+            : `<a class="fiq-module-button fiq-module-button--primary" href="/book-demo" data-analytics-event="demo_request" data-analytics-label="${escapeHtml(entry.name)} detail demo">See ${escapeHtml(entry.name)} in action</a>`}
           <a class="fiq-module-button fiq-module-button--secondary" href="/pricing">View pricing</a>
         </div>
         <ul class="fiq-module-detail__outcomes">${entry.outcomes.map((item) => `<li><i data-lucide="circle-check" aria-hidden="true"></i>${escapeHtml(item)}</li>`).join('')}</ul>
