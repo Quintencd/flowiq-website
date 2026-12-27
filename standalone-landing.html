@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FreightIQ - Intelligent Freight Management</title>
+    <title>FlowIQ - Intelligent Freight Management</title>
     <link rel="icon" type="image/png" href="/flowiq-logo.png">
     <link rel="icon" href="/favicon.ico">
     <link rel="shortcut icon" href="/favicon.ico">
@@ -20,7 +20,7 @@
         .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
         .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.3); }
         @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-20px); } }
-    
+
     /* Keep the marketing menu visible above page visuals. */
     nav.fixed,nav.sticky{top:0;left:0;right:0;z-index:9999!important}#mobileMenu{z-index:10000}
   </style>
@@ -37,7 +37,7 @@
                 </div>
                 <div class="hidden md:flex items-center space-x-8">
                     <a href="#features" class="text-slate-300 hover:text-freight-orange transition-colors">Features</a>
-                    <a href="#modules" class="text-slate-300 hover:text-freight-orange transition-colors">Modules</a>
+                    <a href="/modules" class="text-slate-300 hover:text-freight-orange transition-colors">Modules</a>
                     <a href="#testimonials" class="text-slate-300 hover:text-freight-orange transition-colors">Reviews</a>
                     <a href="#contact" class="text-slate-300 hover:text-freight-orange transition-colors">Contact</a>
                 </div>
@@ -55,7 +55,7 @@
         <div id="mobileMenu" class="md:hidden hidden border-t border-slate-700 bg-freight-slate/95 backdrop-blur-md absolute w-full left-0 top-16 shadow-xl">
             <div class="px-6 py-6 space-y-4">
                 <a href="#features" class="block text-slate-300 hover:text-white font-medium text-lg">Features</a>
-                <a href="#modules" class="block text-slate-300 hover:text-white font-medium text-lg">Modules</a>
+                <a href="/modules" class="block text-slate-300 hover:text-white font-medium text-lg">Modules</a>
                 <a href="#testimonials" class="block text-slate-300 hover:text-white font-medium text-lg">Reviews</a>
                 <a href="#contact" class="block text-slate-300 hover:text-white font-medium text-lg">Contact</a>
                 <a href="https://app.flowiq.info/login" class="block text-slate-300 hover:text-white font-medium text-lg">Login</a>
@@ -75,11 +75,11 @@
                     Management
                 </h1>
                 <p class="text-xl md:text-2xl text-slate-300 mb-8 max-w-3xl mx-auto">
-                    Streamline your entire freight operation with our comprehensive suite of intelligent modules. 
-                    From import to delivery, we've got you covered.
+                    Track shipments, calculate landed costs and check stock before you quote.
+
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="#contact" class="bg-freight-orange hover:bg-freight-orange-dark text-white px-8 py-4 rounded-lg text-lg font-semibold transition-all transform hover:scale-105">
+                    <a href="/signup" class="bg-freight-orange hover:bg-freight-orange-dark text-white px-8 py-4 rounded-lg text-lg font-semibold transition-all transform hover:scale-105">
                         Start Free Trial
                     </a>
                     <a href="#features" class="border border-slate-600 hover:border-orange-500 text-white px-8 py-4 rounded-lg text-lg font-semibold transition-all">
@@ -94,12 +94,12 @@
     <section id="features" class="py-20 bg-freight-slate-light">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <h2 class="text-4xl font-bold text-white mb-4">Why Choose FreightIQ?</h2>
+                <h2 class="text-4xl font-bold text-white mb-4">From shipment to delivery</h2>
                 <p class="text-xl text-slate-300 max-w-2xl mx-auto">
-                    Built for modern freight operations with cutting-edge technology and intuitive design.
+                    Check shipment charges, stock and sales together before deciding what to order next.
                 </p>
             </div>
-            
+
             <div class="grid md:grid-cols-3 gap-8">
                 <div class="card-hover bg-freight-slate p-8 rounded-xl border border-slate-700">
                     <div class="w-12 h-12 bg-orange-500/20 rounded-lg flex items-center justify-center mb-6">
@@ -107,164 +107,38 @@
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
                         </svg>
                     </div>
-                    <h3 class="text-xl font-semibold text-white mb-4">Lightning Fast</h3>
-                    <p class="text-slate-300">Real-time processing and instant updates across all modules. No more waiting for data to sync.</p>
+                    <h3 class="text-xl font-semibold text-white mb-4">Shipment tracking</h3>
+                    <p class="text-slate-300">Check the latest shipment milestone and the documents still outstanding.</p>
                 </div>
-                
+
                 <div class="card-hover bg-freight-slate p-8 rounded-xl border border-slate-700">
                     <div class="w-12 h-12 bg-orange-500/20 rounded-lg flex items-center justify-center mb-6">
                         <svg class="w-6 h-6 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
                         </svg>
                     </div>
-                    <h3 class="text-xl font-semibold text-white mb-4">Enterprise Security</h3>
-                    <p class="text-slate-300">Bank-level security with role-based access control and comprehensive audit trails.</p>
+                    <h3 class="text-xl font-semibold text-white mb-4">Team access</h3>
+                    <p class="text-slate-300">Use roles to decide which records each colleague can work with.</p>
                 </div>
-                
+
                 <div class="card-hover bg-freight-slate p-8 rounded-xl border border-slate-700">
                     <div class="w-12 h-12 bg-orange-500/20 rounded-lg flex items-center justify-center mb-6">
                         <svg class="w-6 h-6 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
                         </svg>
                     </div>
-                    <h3 class="text-xl font-semibold text-white mb-4">Smart Analytics</h3>
-                    <p class="text-slate-300">AI-powered insights and forecasting to optimize your operations and reduce costs.</p>
+                    <h3 class="text-xl font-semibold text-white mb-4">Stock planning</h3>
+                    <p class="text-slate-300">Review sales history and lead times before ordering the next shipment.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Testimonials Section -->
-    <section id="testimonials" class="py-20 bg-freight-slate-light">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl font-bold text-white mb-4">Trusted by Industry Leaders</h2>
-                <p class="text-xl text-slate-300 max-w-2xl mx-auto">
-                    See what our customers are saying about FreightIQ
-                </p>
-            </div>
-            
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="card-hover bg-freight-slate p-8 rounded-xl border border-slate-700">
-                    <div class="flex items-center mb-6">
-                        <div class="flex text-orange-500">
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                        </div>
-                    </div>
-                    <p class="text-slate-300 mb-6 italic">
-                        "FreightIQ has completely transformed our import operations. The landed cost calculations are spot-on, and the real-time tracking has eliminated so many headaches. ROI was achieved within the first month!"
-                    </p>
-                    <div class="flex items-center">
-                        <div class="w-12 h-12 bg-orange-500/20 rounded-full flex items-center justify-center mr-4">
-                            <span class="text-orange-500 font-semibold">SM</span>
-                        </div>
-                        <div>
-                            <h4 class="text-white font-semibold">Sarah Mitchell</h4>
-                            <p class="text-slate-400 text-sm">Operations Director, Global Imports Ltd</p>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="card-hover bg-freight-slate p-8 rounded-xl border border-slate-700">
-                    <div class="flex items-center mb-6">
-                        <div class="flex text-orange-500">
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                        </div>
-                    </div>
-                    <p class="text-slate-300 mb-6 italic">
-                        "The forecasting capabilities are incredible. We've reduced our inventory costs by 30% and improved our delivery times significantly. The AI insights are game-changing for our business."
-                    </p>
-                    <div class="flex items-center">
-                        <div class="w-12 h-12 bg-orange-500/20 rounded-full flex items-center justify-center mr-4">
-                            <span class="text-orange-500 font-semibold">DJ</span>
-                        </div>
-                        <div>
-                            <h4 class="text-white font-semibold">David Johnson</h4>
-                            <p class="text-slate-400 text-sm">CEO, Express Logistics Co</p>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="card-hover bg-freight-slate p-8 rounded-xl border border-slate-700">
-                    <div class="flex items-center mb-6">
-                        <div class="flex text-orange-500">
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                            </svg>
-                        </div>
-                    </div>
-                    <p class="text-slate-300 mb-6 italic">
-                        "The courier comparison feature alone has saved us thousands. Being able to instantly compare rates and book the best option has streamlined our entire delivery process."
-                    </p>
-                    <div class="flex items-center">
-                        <div class="w-12 h-12 bg-orange-500/20 rounded-full flex items-center justify-center mr-4">
-                            <span class="text-orange-500 font-semibold">LW</span>
-                        </div>
-                        <div>
-                            <h4 class="text-white font-semibold">Lisa Wang</h4>
-                            <p class="text-slate-400 text-sm">Supply Chain Manager, TechCorp</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="text-center mt-12">
-                <div class="inline-flex items-center space-x-8 text-slate-400">
-                    <div class="flex items-center">
-                        <span class="text-2xl font-bold text-white mr-2">500+</span>
-                        <span>Happy Customers</span>
-                    </div>
-                    <div class="flex items-center">
-                        <span class="text-2xl font-bold text-white mr-2">99.9%</span>
-                        <span>Uptime</span>
-                    </div>
-                    <div class="flex items-center">
-                        <span class="text-2xl font-bold text-white mr-2">24/7</span>
-                        <span>Support</span>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section id="testimonials" class="py-20 text-center">
+        <h2>How Biomek handles month-end</h2>
+        <p class="my-6">Biomek reports saving about three days on client rebates and settlements each month.</p>
+        <a class="text-orange-700" href="/customers/biomek-case-study">Read the customer story →</a>
     </section>
 
     <!-- Contact Section -->
@@ -273,10 +147,10 @@
             <div class="text-center mb-16">
                 <h2 class="text-4xl font-bold text-white mb-4">Ready to Transform Your Freight Operations?</h2>
                 <p class="text-xl text-slate-300 max-w-2xl mx-auto">
-                    Get started with FreightIQ today. Our team will help you onboard and optimize your operations.
+                    Get started with FlowIQ today. Our team will help you onboard and optimize your operations.
                 </p>
             </div>
-            
+
             <div class="max-w-2xl mx-auto">
                 <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field"
                     action="/.netlify/functions/public-lead" class="bg-freight-slate-light p-8 rounded-xl border border-slate-700">
@@ -322,40 +196,40 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
             <div class="grid md:grid-cols-4 gap-8">
                 <div>
-                    <span class="text-xl font-bold text-white mb-4 block">FreightIQ</span>
+                    <span class="text-xl font-bold text-white mb-4 block">FlowIQ</span>
                     <p class="text-slate-300 mb-4">Intelligent freight management for the modern world.</p>
                 </div>
-                
+
                 <div>
                     <h4 class="text-white font-semibold mb-4">Product</h4>
                     <ul class="space-y-2 text-slate-300">
-                        <li><a href="#" class="hover:text-orange-500 transition-colors">Features</a></li>
-                        <li><a href="#" class="hover:text-orange-500 transition-colors">Pricing</a></li>
-                        <li><a href="#" class="hover:text-orange-500 transition-colors">API</a></li>
+                        <li><a href="#features" class="hover:text-orange-500 transition-colors">Features</a></li>
+                        <li><a href="/pricing" class="hover:text-orange-500 transition-colors">Pricing</a></li>
+                        <li><a href="/modules" class="hover:text-orange-500 transition-colors">Modules</a></li>
                     </ul>
                 </div>
-                
+
                 <div>
                     <h4 class="text-white font-semibold mb-4">Company</h4>
                     <ul class="space-y-2 text-slate-300">
-                        <li><a href="#" class="hover:text-orange-500 transition-colors">About</a></li>
-                        <li><a href="#" class="hover:text-orange-500 transition-colors">Blog</a></li>
+                        <li><a href="/who-flowiq-is-for" class="hover:text-orange-500 transition-colors">Who we help</a></li>
+                        <li><a href="/use-cases/" class="hover:text-orange-500 transition-colors">Use cases</a></li>
                         <li><a href="mailto:support@flowiq.info?subject=Contact%20from%20FlowIQ%20Website" class="hover:text-orange-500 transition-colors">Contact</a></li>
                     </ul>
                 </div>
-                
+
                 <div>
                     <h4 class="text-white font-semibold mb-4">Support</h4>
                     <ul class="space-y-2 text-slate-300">
-                        <li><a href="#" class="hover:text-orange-500 transition-colors">Help Center</a></li>
-                        <li><a href="#" class="hover:text-orange-500 transition-colors">Documentation</a></li>
-                        <li><a href="#" class="hover:text-orange-500 transition-colors">Status</a></li>
+                        <li><a href="/support" class="hover:text-orange-500 transition-colors">Help centre</a></li>
+                        <li><a href="/glossary/" class="hover:text-orange-500 transition-colors">Glossary</a></li>
+                        <li><a href="/tools/" class="hover:text-orange-500 transition-colors">Calculators</a></li>
                     </ul>
                 </div>
             </div>
-            
+
             <div class="border-t border-slate-700 mt-12 pt-8 text-center">
-                <p class="text-slate-400 text-sm">© 2024 FreightIQ. All rights reserved.</p>
+                <p class="text-slate-400 text-sm">© 2026 FlowIQ. All rights reserved.</p>
             </div>
         </div>
     </footer>
@@ -365,6 +239,6 @@
             if (menu) menu.classList.toggle('hidden');
         });
     </script>
-  <script src="/assets/js/main.js?v=12"></script>
+  <script src="/assets/js/main.js?v=25"></script>
 </body>
 </html>

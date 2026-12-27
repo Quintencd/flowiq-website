@@ -4,7 +4,7 @@
   <url><loc>https://www.flowiq.info/llms.txt</loc><lastmod>2026-07-06</lastmod></url>
   <url><loc>https://www.flowiq.info/support.html</loc><lastmod>2026-07-27</lastmod></url>
   <url><loc>https://www.flowiq.info/pricing</loc><lastmod>2026-05-18</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://www.flowiq.info/brandiq-google-ads.html</loc><lastmod>2026-08-14</lastmod></url>
   <url><loc>https://www.flowiq.info/who-flowiq-is-for</loc><lastmod>2026-07-27</lastmod></url>
   <url><loc>https://www.flowiq.info/brochure</loc><lastmod>2026-07-27</lastmod></url>
@@ -73,37 +73,40 @@
   <url><loc>https://www.flowiq.info/how-to-forecast-inventory-properly</loc><lastmod>2026-06-08</lastmod></url>
   <url><loc>https://www.flowiq.info/the-hidden-cost-of-manual-erp-processes</loc><lastmod>2026-06-08</lastmod></url>
   <url><loc>https://www.flowiq.info/why-multi-supplier-containers-create-costing-errors</loc><lastmod>2026-06-08</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/assetiq.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/dashboardiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/companiesiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/salesiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/invoiceiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/purchaseiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/inventoryiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/accountingiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/reportsiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/importiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/exportiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/forecastiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/priceiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/manufacturing.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/projectsiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/ecomiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/payrolliq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/cashiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/journaliq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/warrantyiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/workiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/timeiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/taskiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/deliveryiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/courieriq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/ai-auto-capture.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/agentsiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/slipiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/rfid-stock-tracking.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/posiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/payfast-collections.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/bankingiq.html</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://www.flowiq.info/modules/commission-rebate-automation.html</loc><lastmod>2026-08-17</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/assetiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/dashboardiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/companiesiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/salesiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/invoiceiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/purchaseiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/inventoryiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/accountingiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/reportsiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/importiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/exportiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/forecastiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/priceiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/manufacturing.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/projectsiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/ecomiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/payrolliq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/cashiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/journaliq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/warrantyiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/workiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/timeiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/taskiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/deliveryiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/courieriq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/ai-auto-capture.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/agentsiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/slipiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/rfid-stock-tracking.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/posiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/payfast-collections.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/bankingiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/commission-rebate-automation.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/jobiq.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/whatsapp.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.flowiq.info/modules/chatiq.html</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>

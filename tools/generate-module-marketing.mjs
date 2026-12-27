@@ -1,11 +1,12 @@
+import { examples } from './module-examples.mjs'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { categoryLabels, moduleBySlug, modules } from './module-catalog.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const today = '2026-08-17'
-const catalogueUpdatedAt = modules.map((entry) => entry.updatedAt || today).sort().at(-1)
+const catalogueUpdatedAt = '2026-12-27'
+
 
 const escapeHtml = (value = '') => String(value)
   .replaceAll('&', '&amp;')
@@ -40,7 +41,7 @@ function sharedHead({ title, description, canonical, image, schema }) {
   <link rel="shortcut icon" href="/favicon.ico?v=2">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="/flowiq-light.css?v=24">
-  <link rel="stylesheet" href="/assets/css/modules-marketing.css?v=2">
+  <link rel="stylesheet" href="/assets/css/modules-marketing.css?v=3">
   <script type="application/ld+json">${jsonScript(schema)}</script>
   <script src="https://unpkg.com/lucide@latest" defer></script>
   <script src="/assets/smartlook.js"></script>`
@@ -143,8 +144,8 @@ ${sharedHead({
     <section class="fiq-module-directory__hero">
       <div class="fiq-module-directory__hero-copy">
         <p class="fiq-module-eyebrow">A connected operating system</p>
-        <h1>Discover how much of your business can run in <span>one FlowIQ.</span></h1>
-        <p>More than 30 connected modules and add-ons across operations, finance, planning, people, fulfilment, and review-first automation. Start with what you need now, then expand without rebuilding the operating story.</p>
+        <h1>Explore the <span>FlowIQ modules.</span></h1>
+        <p>Find the tools for your daily work, from a first quote to a stock transfer or month-end review. Check how each module connects to the rest of your business.</p>
         <div class="fiq-module-hero-actions">
           <a class="fiq-module-button fiq-module-button--primary" href="#module-catalog">Explore every module <i data-lucide="arrow-down" aria-hidden="true"></i></a>
           <a class="fiq-module-button fiq-module-button--secondary" href="/book-demo">Build my FlowIQ plan</a>
@@ -177,8 +178,8 @@ ${sharedHead({
 
     <section id="module-catalog" class="fiq-module-catalog" tabindex="-1">
       <div class="fiq-module-catalog__intro">
-        <div><p class="fiq-module-eyebrow">Explore the platform</p><h2>Find the capability behind the outcome.</h2></div>
-        <p>Search by workflow, benefit, or module name. Every card opens a complete product story with features, outcomes, workflow, and connected modules.</p>
+        <div><p class="fiq-module-eyebrow">Explore the platform</p><h2>Find a module.</h2></div>
+        <p>Search for a task like “stock”, “receipts” or “payroll”, or browse by team.</p>
       </div>
       <div class="fiq-module-tools" role="search">
         <label class="fiq-module-search"><i data-lucide="search" aria-hidden="true"></i><span class="sr-only">Search modules</span><input id="moduleSearch" type="search" placeholder="Search modules, workflows, or outcomes…" autocomplete="off"></label>
@@ -199,7 +200,7 @@ ${sharedHead({
     </section>
   </main>
   ${footer()}
-  <script src="/assets/js/main.js?v=13"></script>
+  <script src="/assets/js/main.js?v=25"></script>
   <script src="/assets/js/modules-directory.js?v=1"></script>
   <script src="/assets/website-analytics.js"></script>
   <script src="/assets/growth-analytics.js"></script>
@@ -213,6 +214,7 @@ function featureCard(item, index) {
 }
 
 function renderDetail(entry) {
+  const [question, scenario] = examples[entry.slug]
   const connected = entry.connects.map((slug) => moduleBySlug.get(slug)).filter(Boolean)
   const canonical = `https://www.flowiq.info${urlFor(entry)}`
   const description = `${entry.name} in FlowIQ: ${entry.summary}`.slice(0, 158)
@@ -252,10 +254,6 @@ function renderDetail(entry) {
         <div>${entry.faq.map(([question, answer]) => `<details><summary>${escapeHtml(question)}<i data-lucide="plus" aria-hidden="true"></i></summary><p>${escapeHtml(answer)}</p></details>`).join('')}</div>
       </section>`
     : ''
-  const releaseNote = entry.releaseNote
-    ? `<aside class="fiq-module-boundary"><i data-lucide="shield-check" aria-hidden="true"></i><div><strong>Availability and trust boundary</strong><p>${escapeHtml(entry.releaseNote)}</p></div></aside>`
-    : ''
-
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -279,7 +277,7 @@ ${sharedHead({
         <div class="fiq-module-hero-actions">
           ${featuredTours.has(entry.slug)
             ? `<a class="fiq-module-button fiq-module-button--primary" href="/walkthroughs/?demo=${entry.slug}#module-demos" data-analytics-event="module_view" data-analytics-label="${escapeHtml(entry.name)} video">Watch ${escapeHtml(entry.name)} ${entry.slug === 'importiq' ? 'tour' : 'example'}</a>`
-            : `<a class="fiq-module-button fiq-module-button--primary" href="/book-demo" data-analytics-event="demo_request" data-analytics-label="${escapeHtml(entry.name)} detail demo">See ${escapeHtml(entry.name)} in action</a>`}
+            : `<a class="fiq-module-button fiq-module-button--primary" href="/book-demo" data-analytics-event="demo_request" data-analytics-label="${escapeHtml(entry.name)} detail demo">Book a demo</a>`}
           <a class="fiq-module-button fiq-module-button--secondary" href="/pricing">View pricing</a>
         </div>
         <ul class="fiq-module-detail__outcomes">${entry.outcomes.map((item) => `<li><i data-lucide="circle-check" aria-hidden="true"></i>${escapeHtml(item)}</li>`).join('')}</ul>
@@ -292,7 +290,7 @@ ${sharedHead({
 
     <section class="fiq-module-detail__value">
       <div><p class="fiq-module-eyebrow">Why it matters</p><h2>${escapeHtml(entry.benefit)}</h2></div>
-      <p>FlowIQ keeps this workflow connected to the records, permissions, source documents, and downstream modules that give it operational meaning.</p>
+      <p>${escapeHtml(entry.releaseNote || 'Works with ' + connected.map(item => item.name).join(', ') + '.')}</p>
     </section>
 
     <section class="fiq-module-detail__features" aria-labelledby="features-heading">
@@ -302,40 +300,63 @@ ${sharedHead({
 
     <section class="fiq-module-detail__workflow" aria-labelledby="workflow-heading">
       <div class="fiq-module-detail__workflow-copy">
-        <p class="fiq-module-eyebrow">The operating flow</p>
-        <h2 id="workflow-heading">A clear path from signal to controlled outcome.</h2>
-        <p>${escapeHtml(entry.benefit)} The workflow stays understandable for the person doing the work and reviewable for the person accountable for the result.</p>
+        <p class="fiq-module-eyebrow">Step by step</p>
+        <h2 id="workflow-heading">How ${escapeHtml(entry.name)} works</h2>
+
       </div>
-      <ol>${entry.workflow.map((item, index) => `<li><span>${String(index + 1).padStart(2, '0')}</span><div><strong>${escapeHtml(item)}</strong><small>${index === entry.workflow.length - 1 ? 'The approved result remains connected to its source and history.' : 'Context and ownership stay visible before the next step.'}</small></div></li>`).join('')}</ol>
+      <ol>${entry.workflow.map((item, index) => `<li><span>${String(index + 1).padStart(2, '0')}</span><div><strong>${escapeHtml(item)}</strong></div></li>`).join('')}</ol>
     </section>
 
     <section class="fiq-module-detail__proof" aria-labelledby="proof-heading">
       <div class="fiq-module-detail__proof-media"><img src="${entry.image}" alt="${escapeHtml(entry.imageAlt)}" width="1440" height="900" loading="lazy"></div>
-      <div><p class="fiq-module-eyebrow">Connected by design</p><h2 id="proof-heading">${escapeHtml(entry.name)} does not live in another silo.</h2><p>${escapeHtml(entry.summary)} The same organization, user permissions, and operating records travel through the wider FlowIQ suite.</p></div>
+      <div><p class="fiq-module-eyebrow">In practice</p><h2 id="proof-heading">${escapeHtml(question)}</h2><p>${escapeHtml(scenario)}</p></div>
     </section>
 
-    ${faq}
-    ${releaseNote}
+${faq}
 
     <section class="fiq-module-detail__connected" aria-labelledby="connected-heading">
-      <div class="fiq-module-detail__section-heading"><p class="fiq-module-eyebrow">Works better together</p><h2 id="connected-heading">Continue the operating story.</h2></div>
+      <div class="fiq-module-detail__section-heading"><p class="fiq-module-eyebrow">Works better together</p><h2 id="connected-heading">Explore related modules</h2></div>
       <div>${connected.map((item) => `<a href="${urlFor(item)}" data-module-engagement="${escapeHtml(item.name)} related"><span><i data-lucide="${item.icon}" aria-hidden="true"></i>${escapeHtml(item.name)}</span><p>${escapeHtml(item.tagline)}</p><small>Explore module <i data-lucide="arrow-up-right" aria-hidden="true"></i></small></a>`).join('')}</div>
     </section>
 
     <section class="fiq-module-cta">
-      <p class="fiq-module-eyebrow">See the workflow with your team in mind</p>
-      <h2>Build a practical FlowIQ rollout around the work you want to improve first.</h2>
+      <p class="fiq-module-eyebrow">Personal demo</p>
+      <h2>See ${escapeHtml(entry.name)} in action</h2>
       <p>We will map ${escapeHtml(entry.name)} into the modules, data, and approvals your operation already relies on.</p>
       <div><a class="fiq-module-button fiq-module-button--dark" href="/book-demo">Book a tailored walkthrough</a><a class="fiq-module-button fiq-module-button--light" href="/modules">Explore all modules</a></div>
     </section>
   </main>
   ${footer()}
-  <script src="/assets/js/main.js?v=13"></script>
+  <script src="/assets/js/main.js?v=25"></script>
   <script src="/assets/website-analytics.js"></script>
   <script src="/assets/growth-analytics.js"></script>
 </body>
 </html>`
 }
+
+// Keep the two shared menus in sync with public detail pages without a runtime fetch.
+const groups = {
+  'Sales & customers': 'companiesiq salesiq priceiq invoiceiq ecomiq posiq warrantyiq whatsapp commission-rebate-automation',
+  'Stock & logistics': 'inventoryiq purchaseiq importiq exportiq forecastiq manufacturing deliveryiq courieriq rfid-stock-tracking',
+  'Finance & insights': 'dashboardiq accountingiq bankingiq cashiq journaliq assetiq payfast-collections payrolliq reportsiq',
+  'Work & automation': 'jobiq projectsiq workiq taskiq timeiq ai-auto-capture slipiq chatiq agentsiq',
+}
+const seen = new Set()
+const navigation = Object.entries(groups).map(([label, slugs]) => {
+  const links = slugs.split(' ').map(slug => {
+    const entry = moduleBySlug.get(slug)
+    if (!entry || seen.has(slug)) throw new Error('Unknown or duplicate navigation slug ' + slug)
+    seen.add(slug)
+    return [entry.slug, escapeHtml(entry.name), entry.icon]
+  })
+  return [label, links]
+})
+if (seen.size !== modules.length) throw new Error('Assign every public module to a menu group')
+const navPath = path.join(root, 'assets/js/main.js')
+const navSource = fs.readFileSync(navPath, 'utf8')
+const menuPattern = /var moduleGroups = [^\n]+;/
+if (!menuPattern.test(navSource)) throw new Error('Missing module menu data')
+fs.writeFileSync(navPath, navSource.replace(menuPattern, () => 'var moduleGroups = ' + jsonScript(navigation) + ';'))
 
 fs.writeFileSync(path.join(root, 'modules.html'), renderDirectory())
 fs.mkdirSync(path.join(root, 'modules'), { recursive: true })
@@ -351,7 +372,7 @@ for (const sitemapName of ['sitemap.xml', path.join('public', 'sitemap.xml')]) {
     `  <url><loc>https://www.flowiq.info/modules.html</loc><lastmod>${catalogueUpdatedAt}</lastmod></url>`,
   )
   sitemap = sitemap.replace(/\n  <url><loc>https:\/\/www\.flowiq\.info\/modules\/[^<]+<\/loc><lastmod>[^<]+<\/lastmod><\/url>/g, '')
-  const moduleUrls = modules.map((entry) => `  <url><loc>https://www.flowiq.info${urlFor(entry)}</loc><lastmod>${entry.updatedAt || today}</lastmod></url>`).join('\n')
+  const moduleUrls = modules.map((entry) => `  <url><loc>https://www.flowiq.info${urlFor(entry)}</loc><lastmod>${catalogueUpdatedAt}</lastmod></url>`).join('\n')
   sitemap = sitemap.replace('\n</urlset>', `\n${moduleUrls}\n</urlset>`)
   fs.writeFileSync(sitemapPath, sitemap)
 }

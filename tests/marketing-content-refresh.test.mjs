@@ -52,3 +52,36 @@ test('brochure links to demo and attributed results without legacy promises', ()
   for (const slug of ['biomek', 'ce-legal']) assert.ok(page.includes(`href="/customers/${slug}-case-study"`))
   assert.doesNotMatch(page, /2024 FlowIQ|SOC 2 Certified|Live in 24 Hours|Unlimited users|Automatic two-way sync/i)
 })
+
+test('the shared menu and examples cover the public catalogue exactly once', async () => {
+  const { modules } = await import('../tools/module-catalog.mjs')
+  const { examples } = await import('../tools/module-examples.mjs')
+  const groups = JSON.parse(read('assets/js/main.js').match(/var moduleGroups = (.*);/)[1])
+  const slugs = modules.map(entry => entry.slug).sort()
+  assert.deepEqual(groups.flatMap(([, links]) => links.map(([slug]) => slug)).sort(), slugs)
+  assert.deepEqual(Object.keys(examples).sort(), slugs)
+  for (const entry of modules) {
+    const html = read('modules/' + entry.slug + '.html')
+    assert.ok(html.includes('id="proof-heading"'), entry.slug)
+    if (entry.releaseNote) assert.ok(html.includes(entry.releaseNote), entry.slug)
+  }
+})
+
+test('guide FAQ schema matches the visible questions and answers', async () => {
+  const { readdirSync } = await import('node:fs')
+  const signatures = new Set()
+  for (const path of readdirSync(file('')).filter(name => name.endsWith('.html'))) {
+    const html = read(path)
+    if (!html.includes('<details><summary>')) continue
+    const faq = Array.from(html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g),
+      match => JSON.parse(match[1])).find(item => item['@type'] === 'FAQPage')
+    assert.ok(faq, path)
+    const visible = Array.from(html.matchAll(/<details><summary>(.*?)<\/summary><p>(.*?)<\/p><\/details>/g),
+      ([, q, a]) => [q, a].map(text => text.replaceAll('&amp;', '&').replaceAll('&#x27;', "'")))
+    assert.deepEqual(visible, faq.mainEntity.map(item => [item.name, item.acceptedAnswer.text]), path)
+    const signature = JSON.stringify(visible)
+    assert.ok(!signatures.has(signature), path)
+    signatures.add(signature)
+  }
+  assert.ok(signatures.size >= 26)
+})
