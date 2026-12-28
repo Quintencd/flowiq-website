@@ -1591,7 +1591,6 @@
         "accountingiq",
         "invoiceiq",
         "purchaseiq",
-        "timeiq",
         "inventoryiq",
         "priceiq",
         "importiq",
@@ -2080,7 +2079,6 @@
         "invoiceiq",
         "purchaseiq",
         "workiq",
-        "timeiq",
         "inventoryiq",
         "priceiq",
         "importiq",
@@ -2536,7 +2534,6 @@
         "invoiceiq",
         "purchaseiq",
         "workiq",
-        "timeiq",
         "inventoryiq",
         "priceiq",
         "importiq",
@@ -2552,8 +2549,7 @@
         "custom_price_lists",
         "automation_basic",
         "automation_advanced",
-        "barcode_scanning",
-        "timeiq_finance_bridge"
+        "barcode_scanning"
       ],
       "add_ons": {
         "extra_users": {
@@ -2962,7 +2958,6 @@
         "invoiceiq",
         "purchaseiq",
         "workiq",
-        "timeiq",
         "inventoryiq",
         "priceiq",
         "importiq",
@@ -2990,7 +2985,6 @@
         "automation_basic",
         "automation_advanced",
         "barcode_scanning",
-        "timeiq_finance_bridge",
         "bankingiq",
         "accounting_recon_advanced",
         "accounting_auto_payment_matching",

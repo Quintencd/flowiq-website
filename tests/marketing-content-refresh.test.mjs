@@ -85,3 +85,11 @@ test('guide FAQ schema matches the visible questions and answers', async () => {
   }
   assert.ok(signatures.size >= 26)
 })
+
+test('unreleased TimeIQ stays out of public navigation, pricing and walkthroughs', () => {
+  for (const path of ['modules.html', 'assets/js/main.js', 'pricing-data.json', 'walkthroughs/index.html', 'sitemap.xml', 'public/sitemap.xml']) {
+    assert.doesNotMatch(read(path), /timeiq/i, path)
+  }
+  assert.ok(!existsSync(file('modules/timeiq.html')))
+  for (const id of ['taskiq', 'workiq']) assert.ok(read('modules.html').includes('/modules/' + id + '.html'))
+})

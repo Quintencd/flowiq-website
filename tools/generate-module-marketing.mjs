@@ -200,7 +200,7 @@ ${sharedHead({
     </section>
   </main>
   ${footer()}
-  <script src="/assets/js/main.js?v=25"></script>
+  <script src="/assets/js/main.js?v=26"></script>
   <script src="/assets/js/modules-directory.js?v=1"></script>
   <script src="/assets/website-analytics.js"></script>
   <script src="/assets/growth-analytics.js"></script>
@@ -327,7 +327,7 @@ ${faq}
     </section>
   </main>
   ${footer()}
-  <script src="/assets/js/main.js?v=25"></script>
+  <script src="/assets/js/main.js?v=26"></script>
   <script src="/assets/website-analytics.js"></script>
   <script src="/assets/growth-analytics.js"></script>
 </body>
@@ -339,7 +339,7 @@ const groups = {
   'Sales & customers': 'companiesiq salesiq priceiq invoiceiq ecomiq posiq warrantyiq whatsapp commission-rebate-automation',
   'Stock & logistics': 'inventoryiq purchaseiq importiq exportiq forecastiq manufacturing deliveryiq courieriq rfid-stock-tracking',
   'Finance & insights': 'dashboardiq accountingiq bankingiq cashiq journaliq assetiq payfast-collections payrolliq reportsiq',
-  'Work & automation': 'jobiq projectsiq workiq taskiq timeiq ai-auto-capture slipiq chatiq agentsiq',
+  'Work & automation': 'jobiq projectsiq workiq taskiq ai-auto-capture slipiq chatiq agentsiq',
 }
 const seen = new Set()
 const navigation = Object.entries(groups).map(([label, slugs]) => {

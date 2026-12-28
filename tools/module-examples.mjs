@@ -21,7 +21,6 @@ export const examples = {
   journaliq: ['Why was this adjustment made?', 'Check the reason, accounts and supporting details together before reviewing the journal entry.'],
   warrantyiq: ['Is this item covered?', 'Check the original sale and claim details, record the assessment and keep the customer updated on the outcome.'],
   workiq: ['Who owns the next step?', 'Follow a customer request through the team’s work stages and identify what is holding up the handover.'],
-  timeiq: ['How long did the work take?', 'Review recorded time with the people doing the work before estimating the next assignment.'],
   taskiq: ['What needs attention today?', 'Turn the action agreed in a meeting into a task with an owner and due date. Check its status at the next review.'],
   deliveryiq: ['Has the customer received the order?', 'Review the delivery status and available proof before answering a query about a dispatched order.'],
   courieriq: ['Where is the parcel?', 'Use the shipment reference and available courier updates to check the latest status before contacting the customer.'],

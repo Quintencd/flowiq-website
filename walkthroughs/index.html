@@ -81,7 +81,7 @@
         </div>
       </div>
       <div class="walkthrough-stats" aria-label="Walkthrough library status">
-        <div class="walkthrough-stat"><strong>17</strong><span>guided videos</span></div>
+        <div class="walkthrough-stat"><strong>16</strong><span>guided videos</span></div>
         <div class="walkthrough-stat"><strong>5</strong><span>worked examples</span></div>
         <div class="walkthrough-stat"><strong>Guided</strong><span>captions and chapters</span></div>
       </div>
@@ -172,7 +172,7 @@
   </script>
   <script src="/assets/website-analytics.js"></script>
   <script src="/assets/growth-analytics.js"></script>
-  <script src="/assets/js/main.js?v=25"></script>
+  <script src="/assets/js/main.js?v=26"></script>
   <script>
     const demoAssetVersion = '20260608-guided-v1';
     const demos = [
@@ -189,7 +189,6 @@
       {id:'accountingiq',title:'AccountingIQ',group:'Finance',duration:'0:54',asset:'accountingiq-real-clickthrough-v1',summary:'Finance users see accounting, VAT, journals, receivables and payables with operational source context.',chapters:['Finance workspace','Review controls','Connected close'],benefits:['Reduce month-end chasing.','Keep source context attached to finance work.','Connect accounting to sales, purchasing and imports.']},
       {id:'reportsiq',title:'ReportsIQ',group:'Reporting',duration:'0:54',asset:'reportsiq-real-clickthrough-v1',summary:'Management reporting turns operational activity into practical business answers.',chapters:['Reporting centre','Business answers','Executive review'],benefits:['Reduce manual report preparation.','Review customers, suppliers, sales and finance from one source.','Give leaders answers before meetings.']},
       {id:'payrolliq',title:'PayrollIQ',group:'People',duration:'0:54',asset:'payrolliq-real-clickthrough-v1',summary:'Payroll and people records connect to commissions, finance and audit-ready operational context.',chapters:['People records','Payroll workflow','Finance connection'],benefits:['Make payroll easier to review.','Connect people costs to the wider system.','Support cleaner HR, payroll and accounting handoff.']},
-      {id:'taskiq-workiq-timeiq',title:'TaskIQ, WorkIQ and TimeIQ',group:'Work Control',duration:'0:54',asset:'taskiq-workiq-timeiq-real-clickthrough-v1',summary:'Tasks, work ownership, dates and time context reduce manual chasing and management noise.',chapters:['Open work','Ownership and dates','Time and performance'],benefits:['Show accountability without another meeting.','Track bottlenecks and follow-ups in one place.','Connect work execution to operational outcomes.']},
       {id:'operationsiq',title:'ProjectsIQ and delivery',group:'Operations',duration:'0:54',asset:'operationsiq-real-clickthrough-v1',summary:'Project and delivery execution sits beside sales, purchasing, stock and finance rather than outside the system.',chapters:['Execution workspace','Project context','Delivery control'],benefits:['Control operational execution beyond finance.','Keep field activity connected to commercial outcomes.','Use evidence and status to reduce follow-up gaps.']},
       {id:'specialist-flows',title:'Commerce, exports & warranties',group:'Specialist',duration:'0:54',asset:'specialist-flows-real-clickthrough-v1',summary:'Specialist workflows show how FlowIQ expands into ecommerce, exports and after-sale support.',chapters:['Specialist workflows','Channel control','After-sale handling'],benefits:['Explore additional workflows as your business grows.','Connect specialist work to core records.','Keep channel and after-sale context inside FlowIQ.']},
       {"id":"settings-admin","title":"Settings","group":"Admin","summary":"Plan access for a new team member without sharing a login.","asset":"settings-admin-example-202612","duration":"0:24","example":true,"chapters":["Identify the role","Review access","Verify the setup"],"benefits":["Plan individual accounts.","Keep unrelated records private.","Review access with the team lead."],"callouts":[{"at":0,"title":"Identify the role","body":"Start with the work the team member needs to carry out."},{"at":8,"title":"Review access","body":"Check the selected role against the responsibilities of the job."},{"at":16,"title":"Verify the setup","body":"Ask the team member to check their workspace with their own login."}]},
@@ -199,7 +198,7 @@
       'Sales & customers': ['companiesiq', 'salesiq', 'invoiceiq', 'priceiq'],
       'Stock & logistics': ['purchaseiq', 'importiq', 'inventoryiq', 'forecastiq', 'specialist-flows'],
       'Finance & insights': ['dashboardiq', 'accountingiq', 'reportsiq', 'payrolliq'],
-      'Work & automation': ['ai-auto-capture', 'taskiq-workiq-timeiq', 'operationsiq', 'settings-admin']
+      'Work & automation': ['ai-auto-capture', 'operationsiq', 'settings-admin']
     };
     const groups = ['All', ...Object.keys(topics)];
     const grid = document.querySelector('[data-demo-grid]');

@@ -18,8 +18,8 @@ test('retained before-images are exact original website files', () => {
   assert.equal(sha(original('support.html')), '0751f611ab49c402a6a841a86ef8a490659df417d28e9170d8ae9f450b1456ef');
 });
 
-test('terms change only the date and Shopify description, preserving every other legal/provider/script byte', () => {
-  const before = original('terms.html'), after = read('terms.html');
+test('terms with refreshed navigation change only the date and Shopify description, preserving every other legal/provider/script byte', () => {
+  const before = original('terms.html').replace('main.js?v=12', 'main.js?v=26'), after = read('terms.html');
   const old = once(before, /^        <p class="text-slate-600">When a User authorises a Shopify connection[^\n]+<\/p>$/gm)[0];
   const next = once(after, /^        <p class="text-slate-600 mb-2">When a User authorises a Shopify connection[^\n]+<\/p>\n        <p class="text-slate-600 mb-2">This connector route[^\n]+<\/p>\n        <p class="text-slate-600">Any historical Shopify-billed subscription[^\n]+<\/p>$/gm)[0];
   assert.ok(next.includes('The User may disconnect the integration at any time.'));
@@ -28,8 +28,8 @@ test('terms change only the date and Shopify description, preserving every other
   assert.equal(after.replace(next, old).replace('Last Updated: 15 October 2026', 'Last Updated: 8 August 2026'), before);
 });
 
-test('support changes only the Shopify description and billing-help sentence', () => {
-  const before = original('support.html'), after = read('support.html');
+test('support with refreshed navigation changes only the Shopify description and billing-help sentence', () => {
+  const before = original('support.html').replace('main.js?v=12', 'main.js?v=26'), after = read('support.html');
   const region = /<h2 class="mt-5 text-2xl font-bold text-slate-950">FlowIQ Operations for Shopify<\/h2>\n([\s\S]*?)        <ul class="mt-5 space-y-3 text-sm text-slate-600">/g;
   const old = once(before, region)[1], next = once(after, region)[1];
   assert.equal((old.match(/<p /g) || []).length, 1);

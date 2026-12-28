@@ -174,16 +174,6 @@ const recordingDefinitions = [
     benefits: ['Connects payroll activity into the wider business system.', 'Keeps people, commission and payroll context easier to audit.', 'Supports better handoff between HR, payroll and accounting.']
   },
   {
-    id: 'taskiq-workiq-timeiq',
-    title: 'TaskIQ, WorkIQ and TimeIQ Control',
-    group: 'Work Control',
-    url: '/taskiq',
-    asset: 'taskiq-workiq-timeiq-real-clickthrough-v1',
-    durationMs: 62000,
-    chapters: ['Open work', 'Ownership and dates', 'Time and performance'],
-    benefits: ['Shows how FlowIQ reduces manual chasing.', 'Connects work ownership, dates and operational follow-up.', 'Gives managers a clearer view of bottlenecks and accountability.']
-  },
-  {
     id: 'operationsiq',
     title: 'ProjectsIQ and Delivery Operations',
     group: 'Operations',
