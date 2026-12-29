@@ -33,3 +33,12 @@ Desktop and mobile checks passed against the local site. POSIQ appears once besi
 ## JobIQ pricing
 
 The generated catalogue prices one JobIQ workspace at R1,490 per month or US$99 per month in the US price book. Local Chrome verified the add-on, price breakdown and updated totals in both currencies, for monthly and annual billing. The Billing release record in the app repository owns the coordinated PayFast and catalogue cutover. Quinten owns website publication.
+
+
+## 29 December 2026 — SalesIQ Starter add-on
+
+The canonical app Billing task record is `docs/Billing/2026-12-29_salesiq_starter_addon.md` in `Quintencd/flowiq-app`; it owns the one acceptance list. Website source adds SalesIQ to the optional-module cards and plan comparison, and the two starter catalogue entries atR590/month orR6372/year (US counterpart$39/month or$421/year). Higher plans retain included SalesIQ. Existing calculator consumes those entries without a new purchase/payment implementation. Raw feed preimages are preserved; unrelated generated-catalogue drift is excluded.
+
+Actual local calculator checks: Starter Lite+SalesIQ=R889/month; Starter+SalesIQ=R1380/month; Starter+SalesIQ=R14904/year; selecting Growth Lite removes the paid SalesIQ option and returns its included plan total. Compact390x852CSS layout has no horizontal page overflow. Desktop/compact screenshots are retained in the app Billing task evidence. This is a public estimate, not a provider transaction. No GitHub push, publication or live verification occurred; Quinten retains publication. Backend rollout and full signed-in acceptance remain open in the Billing record.
+
+Local continuation completed after Quinten approved R590: compact visual capture now correctly uses document scroll coordinates and shows checked SalesIQ/R889 without page overflow. App Billing owns final 95 passing regression tests, 73 genuine signed-in access checks and SQL/recovery acceptance. Scoped website source is prepared on local main for Quinten's push; Required CI, backend release and frontend publication/live readback remain separate and pending.

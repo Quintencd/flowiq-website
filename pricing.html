@@ -520,6 +520,7 @@
     }
 
     const addOnOrder = [
+      'salesiq_addon',
       'messaging_pack',
       'assetiq_addon',
       'payfast_collections',
@@ -546,6 +547,7 @@
     const MARKETING_USD_RATE = 18.5;
     const INDUSTRY_RECOMMENDATION_TOOLTIP = 'Based on common module combinations selected by similar businesses.';
     const addOnCategoryLabels = {
+      salesiq_addon: 'Sales & CRM',
       messaging_pack: 'Business communication',
       assetiq_addon: 'Asset management',
       payfast_collections: 'Client collections',
@@ -1009,7 +1011,7 @@
         { type: 'row', label: 'PriceIQ custom price lists', get: (p) => formatLimit(p?.limits?.custom_price_lists) },
         { type: 'section', label: 'Modules' },
         { type: 'row', label: 'ReportsIQ', get: (p) => hasFeature(p, 'reportsiq') ? 'Included' : '—', center: true },
-        { type: 'row', label: 'SalesIQ', get: (p) => hasFeature(p, 'salesiq') ? 'Included' : '—', center: true },
+        { type: 'row', label: 'SalesIQ CRM & sales pipelines', get: (p) => addOnAvailabilityLabel(p, 'salesiq_addon', hasFeature(p, 'salesiq')), center: true },
         { type: 'row', label: 'PriceIQ', get: (p) => hasFeature(p, 'priceiq') ? 'Included' : '—', center: true },
         {
           type: 'row',
